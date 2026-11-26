@@ -1,0 +1,327 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Arpit Pathak – Engineering Manager</title>
+<style>
+  :root{
+    --paper:#fdfbf7; --ink:#000; --muted:#251f1c; --rule:#a6a6a6;
+    --head:'Roboto Slab','Rockwell','Georgia',serif;
+    --body:'Inter','Segoe UI','Helvetica Neue',Arial,sans-serif;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{background:#e9e6df}
+  body{font-family:var(--body);color:var(--ink);font-size:12px;line-height:1.4;padding:24px 0}
+  a{color:inherit}
+  .sheet{width:794px;margin:0 auto;background:var(--paper);padding:40px 45px 44px;box-shadow:0 2px 12px rgba(0,0,0,.12)}
+
+  /* ---------- Header ---------- */
+  .rule-thick{border-top:3px solid var(--ink)}
+  header{display:grid;grid-template-columns:86px 1fr 150px 150px;gap:16px;align-items:center;padding:6px 3px}
+  .photo{width:85px;height:85px;object-fit:cover;background:#d9d4ca;display:flex;align-items:center;justify-content:center;font:700 26px var(--head);color:#6b645c}
+  .photo{position:relative;overflow:hidden}
+  .photo img{position:absolute;inset:0;width:85px;height:85px;object-fit:cover;display:block}
+  h1{font:700 23px/1 var(--head);letter-spacing:-.3px;text-transform:uppercase}
+  .title{font:700 13.3px/1.2 var(--body);margin-top:6px}
+  .contact{font-size:10.7px;line-height:1.45}
+  .contact div{display:flex;gap:6px;align-items:flex-start;margin-bottom:2px}
+  .contact .ic{width:12px;flex:0 0 12px;text-align:center;font-size:10px}
+  .chips{display:flex;flex-wrap:wrap;gap:5px;justify-content:center;padding:6px 0 0}
+  .chips span{font-size:9px;font-weight:600;border:1px solid #cfc9bf;border-radius:3px;padding:1px 5px;background:#fff}
+
+  /* ---------- Sections ---------- */
+  .sec{display:grid;grid-template-columns:105px 1fr;gap:12px;padding:14px 0}
+  .sec + .sec{border-top:1px solid var(--rule)}
+  .label{font:700 13.3px/1.3 var(--head);letter-spacing:.5px;text-transform:uppercase;padding-top:1px}
+  .lead{font:700 13.3px/1.3 var(--body);text-decoration:underline;margin-bottom:8px}
+
+  .skills p{margin-bottom:3px}
+  .skills b{font-weight:700}
+
+  /* ---------- Roles ---------- */
+  .role{display:grid;grid-template-columns:105px 1fr;gap:12px;padding:10px 0;break-inside:avoid;page-break-inside:avoid}
+  .role + .role .rbody{border-top:1px solid var(--rule);padding-top:10px}
+  .role + .role .rail{padding-top:10px}
+  .rail{position:relative;text-align:center}
+  .rail .ind{font:700 10px/1.35 var(--head);text-decoration:underline;color:var(--muted);display:block;padding-right:16px}
+  .rail .ten{font-size:9.8px;color:var(--muted);display:block;padding-right:16px;margin-top:2px}
+  .rail::after{content:"";position:absolute;right:0;top:4px;bottom:4px;border-left:1px solid var(--rule)}
+  .rail::before{content:"";position:absolute;right:-4px;top:0;width:7px;height:7px;border:1px solid var(--rule);border-radius:50%;background:var(--paper);z-index:1}
+  .rbody h3{font:700 13.3px/1.3 var(--body)}
+  .rbody h3 a{text-decoration:underline}
+  .dates{font-size:12px;margin:2px 0 4px}
+  .rbody h4{font-size:12px;font-weight:700;text-decoration:underline;margin:6px 0 2px}
+  ul{padding-left:18px}
+  li{margin-bottom:1px}
+  .stack{margin-top:2px}
+  .subhead{font:700 12px var(--head);letter-spacing:.4px;text-transform:uppercase;color:var(--muted);margin:10px 0 0 117px;padding-top:8px;border-top:1px dashed var(--rule)}
+
+  /* ---------- Education ---------- */
+  .edu{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+  .edu h3{font:700 13.3px/1.3 var(--body)}
+  .edu p{text-align:center;margin-top:4px}
+  .edu .deg{text-align:left}
+
+  .personal p{margin-bottom:1px}
+  .end{border-top:3px solid var(--ink);margin-top:6px}
+
+  .back{width:794px;margin:0 auto 12px;font-size:13px;color:#4b525c}
+  @media screen and (max-width:820px){.back{width:auto;padding:0 16px}}
+  /* ---------- Print: A4 ---------- */
+  @page{size:A4;margin:12mm 0}
+  @media print{
+    html,body{background:var(--paper);padding:0}
+    .back{display:none}
+    .sheet{box-shadow:none;width:794px;padding:0 45px}
+    .role{break-inside:auto;page-break-inside:auto}
+    .rbody h3,.rbody h4,.dates{break-after:avoid;page-break-after:avoid}
+    li,.skills p,.edu,.personal{break-inside:avoid}
+    body{line-height:1.33}
+    .sec{padding:9px 0}
+    .role{padding:6px 0}
+    .role + .role .rbody,.role + .role .rail{padding-top:7px}
+    .rbody h4{margin-top:4px}
+    li{margin-bottom:0}
+  }
+  @media screen and (max-width:820px){
+    .sheet{width:100%;padding:24px 16px}
+    header{grid-template-columns:70px 1fr}
+    .contact{grid-column:span 2}
+    .sec,.role{grid-template-columns:1fr}
+    .rail{text-align:left}.rail::after,.rail::before{display:none}
+    .subhead{margin-left:0}
+  }
+</style>
+</head>
+<body>
+<p class="back"><a href="../">← Back to portfolio</a> &nbsp;|&nbsp; <a href="Arpit_Pathak_Resume.pdf">Download PDF</a></p>
+<div class="sheet">
+
+  <div class="rule-thick"></div>
+  <header>
+    <div class="photo"><img src="photo.jpg" alt="Arpit Pathak" onerror="this.remove()"><span>AP</span></div>
+    <div>
+      <h1>Arpit Pathak</h1>
+      <div class="title">Engineering Manager</div>
+    </div>
+    <div class="contact">
+      <div><span class="ic">✉</span><a href="mailto:arpitmca1992@gmail.com">arpitmca1992@gmail.com</a></div>
+      <div><span class="ic">in</span><a href="https://www.linkedin.com/in/arpit-pathak-dev-ops/">arpit-pathak-dev-ops</a></div>
+    </div>
+    <div class="contact">
+      <div><span class="ic">⌂</span><span>Udaipur, Rajasthan, India</span></div>
+      <div><span class="ic">↗</span><a href="https://arpitmca1992.github.io/">arpitmca1992.github.io</a></div>
+    </div>
+  </header>
+  <div class="chips">
+    <span>AWS</span><span>Bedrock</span><span>Strands</span><span>LangGraph</span><span>MCP</span><span>Python</span><span>PHP / Laravel</span><span>Node.js</span><span>Docker</span><span>Jenkins</span><span>Grafana</span><span>Azure</span><span>GCP</span><span>n8n</span>
+  </div>
+  <div class="rule-thick" style="margin-top:6px"></div>
+
+  <!-- Objective -->
+  <section class="sec">
+    <div class="label">Objective</div>
+    <div>
+      <p>Engineering leader with 12+ years across software development, cloud infrastructure, DevOps and AI engineering, delivering secure and scalable platforms.</p>
+      <p>Seeking a senior engineering or AI/agentic-systems leadership role to build reliable platforms and grow high-performing teams.</p>
+      <p>Strengths: delivery ownership, system architecture, DevOps maturity and secure AI-assisted engineering.</p>
+    </div>
+  </section>
+
+  <!-- About -->
+  <section class="sec">
+    <div class="label">About Me</div>
+    <p>Delivery owner for large-scale client and internal platforms, from architecture to production. Hands-on with agentic AI (AWS Strands, Bedrock, Google ADK, LangGraph, MCP, guardrails), AWS/Azure/GCP cloud and DevOps, and secure AI-assisted engineering aligned to SAST, VAPT and OWASP.</p>
+  </section>
+
+  <!-- Skills (merged, moved up) -->
+  <section class="sec skills">
+    <div class="label">Technical Skills</div>
+    <div>
+      <p><b>Agentic AI &amp; LLM:</b> AWS Strands, Google ADK, LangChain, LangGraph, Amazon Bedrock (Claude, Nova), OpenAI API, MCP servers &amp; tools, skills design, guardrails, model routing, multi-stage agent pipelines, OCR + LLM, n8n, PyTorch.</p>
+      <p><b>AI Coding Agents:</b> Kiro, Claude Code, Cursor, Codex, Antigravity, Amazon Q, Emergent, Windsurf, Replit; AI-driven code review and agent selection by task.</p>
+      <p><b>Languages &amp; Backend:</b> Python (Flask, Django), Node.js, PHP (Laravel, CodeIgniter), JavaScript, TypeScript, Java, C, SQL, Shell Scripting.</p>
+      <p><b>Frontend:</b> HTML5, CSS3, React, Vue.js, Angular, Bootstrap, Material-UI, jQuery, AJAX, Cordova, WordPress.</p>
+      <p><b>Cloud &amp; Infrastructure:</b> AWS (EC2, ECS, Lambda, Cognito, SES, CloudWatch, Graviton), Azure, Google Cloud (App Engine, Compute Engine, AutoML), Cloudflare; LAMP, auto-scaling, cost optimization.</p>
+      <p><b>DevOps, Security &amp; Observability:</b> Git, GitHub, Bitbucket, Azure Repos, Azure DevOps, Jenkins, Docker, CI/CD; SAST, VAPT, OWASP Top 10, SonarQube; Zabbix, Grafana, Prometheus; release automation.</p>
+      <p><b>Databases &amp; Storage:</b> MySQL, PostgreSQL, MongoDB, Redis (SQL &amp; NoSQL), BigData; database architecture, query optimization, data modeling.</p>
+      <p><b>Platforms &amp; Tools:</b> Bitrix24 and custom CRM, chatbots, Google APIs, Google Analytics, SEO, Composer, NPM, Webpack, Babel, Visual Studio.</p>
+      <p><b>Documentation &amp; Governance:</b> Architecture diagrams, system specifications, technical memos, ISO &amp; CMMI audit documentation, SOPs, release notes, Markdown docs.</p>
+      <p><b>Delivery &amp; Engineering Management:</b> Agile/Scrum, requirements analysis, effort estimation, sprint planning, delivery management, testing practices, branching &amp; release strategies.</p>
+    </div>
+  </section>
+
+  <!-- Experience -->
+  <section class="sec" style="padding-bottom:4px">
+    <div class="label">Experience</div>
+    <div class="lead">Total: 12+ Years. Secure Software, System Design, DevOps &amp; Agentic AI Leadership</div>
+  </section>
+
+  <div class="role">
+    <div class="rail"><span class="ind">IT Services</span><span class="ten">Feb 2023 – now</span></div>
+    <div class="rbody">
+      <h3><a href="https://kadellabs.com">Kadel Labs</a> (Full-time) | Engineering Manager</h3>
+      <div class="dates">Feb 2023 – Present</div>
+      <h4>Career Progression</h4>
+      <ul><li>Joined as Lead Developer; promoted to Principal Engineer and then Engineering Manager for consistent delivery, technical leadership and DevOps ownership.</li></ul>
+      <h4>AI &amp; Agentic Engineering</h4>
+      <ul>
+        <li>Architected a 5-stage agentic appraisal-review pipeline for lending: model router (Claude Opus for high-stakes decisions, Amazon Nova Pro for volume checks), asyncio parallelism, idempotent stages, observability and a CI quality gate.</li>
+        <li>Lead an 8-member agentic AI team building systems with AWS Strands, Bedrock, Google ADK, LangChain and LangGraph, using MCP tools, guardrails and reusable skills.</li>
+        <li>Delivered POCs for OCR + LLM document pipelines and n8n-based workflow automations integrating internal and client processes.</li>
+        <li>Built AI accelerators for chatbots, intelligent summarization, workflow optimization, and automated data operations.</li>
+        <li>Integrated AI-driven code review pipelines using n8n and Amazon Q for an enterprise use case.</li>
+        <li>Defined AI-assisted development practices (AIDLC): secure coding aligned to SAST/VAPT, and when to use Kiro, Claude, Cursor, Codex or Antigravity.</li>
+      </ul>
+      <h4>Leadership &amp; Delivery Responsibilities</h4>
+      <ul>
+        <li>Lead a 16-member delivery team (12 developers and DevOps engineers, plus QA) across concurrent projects, ensuring timely delivery, quality and stakeholder alignment.</li>
+        <li>Own complete delivery cycles: requirement analysis, estimation, sprint planning, architectural decisions, deployment oversight, and post-release production movement.</li>
+        <li>Act as delivery owner for 3+ large-scale projects, coordinating with clients, product owners, QA, DevOps, and cross-functional teams for business–technology alignment.</li>
+        <li>Mentor developers on coding standards, DevOps practices, architecture patterns, debugging, and agile methodologies.</li>
+        <li>Contribute to hiring, capability building, performance evaluations, and improving team efficiency and delivery consistency.</li>
+      </ul>
+      <h4>Engineering &amp; DevOps</h4>
+      <ul>
+        <li>Oversee CI/CD pipelines, automated deployments, observability tools, cloud infrastructure readiness, and environment provisioning across a diverse project portfolio.</li>
+        <li>Lead engineering across CRM systems, workflow automation platforms, chatbots, legal-tech applications, and internal enterprise tools.</li>
+        <li>Establish and enforce best practices for code reviews, branching strategies, release processes, documentation quality, and API/module integration.</li>
+        <li>Led AWS Intel → Graviton (ARM) migration, improving performance and reducing infrastructure cost.</li>
+        <li>Implemented Zabbix, Grafana, and Prometheus for monitoring, observability, and auto-scaling insights.</li>
+      </ul>
+      <h4>Quality, Compliance &amp; Process Governance</h4>
+      <ul>
+        <li>Implemented and maintained engineering processes required for ISO and CMMI audits, ensuring compliance, documentation readiness, and process adherence across teams.</li>
+        <li>Strengthened internal quality standards through improved code review protocols, testing practices, and standardized development workflows.</li>
+        <li>Authored lending-domain documentation (credit appraisal memos, user stories, acceptance criteria, onboarding guides) aligned to RBI, Basel III and Tandon norms.</li>
+      </ul>
+      <h4>Key Achievements</h4>
+      <ul><li>Employee of the Month (2×) and Employee of the Year (1×).</li></ul>
+    </div>
+  </div>
+
+  <div class="role">
+    <div class="rail"><span class="ind">Education</span><span class="ten">2 yrs 3 mos</span></div>
+    <div class="rbody">
+      <h3><a href="https://www.iima.ac.in">IIM Ahmedabad</a> (Third-party payroll, Full-time) | Software Engineer</h3>
+      <div class="dates">Nov 2020 – Feb 2023</div>
+      <ul>
+        <li>Built enterprise applications for administration, admissions, finance, HR, faculty services, staff operations and IT infrastructure management.</li>
+        <li>Led the complete development of the IIMA Vaccination Management Portal during the COVID-19 pandemic, facilitating secure tracking, registration, and reporting for the entire campus community.</li>
+        <li>Created and enhanced critical academic applications for programs such as EPGD-ABA, FDP, PhD, and other executive education offerings, ensuring smooth admission processes and program lifecycle workflows.</li>
+        <li>Developed a comprehensive Online Learning Management System (LMS) for coursework, content delivery, faculty interaction, and access to digital learning resources.</li>
+        <li>Directed the modernization and migration of legacy systems to secure, scalable Laravel-based architectures, enhancing reliability, security, and long-term maintainability.</li>
+      </ul>
+      <p class="stack">Stack: CodeIgniter 4, Laravel, MySQL, PostgreSQL, in-house LAMP, AWS EC2, Git.</p>
+    </div>
+  </div>
+
+  <div class="role">
+    <div class="rail"><span class="ind">Govt. Legal Service</span><span class="ten">1 yr 9 mos</span></div>
+    <div class="rbody">
+      <h3><a href="https://gujarathighcourt.nic.in">Gujarat High Court</a> (Third-party payroll, Full-time) | Software Engineer</h3>
+      <div class="dates">Feb 2019 – Nov 2020</div>
+      <ul>
+        <li>Built a complete e-court management system under NIC supervision for the Government Pleader office: case filing, billing, payments, drafting, proceedings and scheduling, developed to OWASP Top 10 security practices.</li>
+        <li>Worked directly with NIC authorities; designed reusable, reliable code for distributed cloud environments.</li>
+        <li>Modernized legacy codebases to current development standards, improving functionality.</li>
+        <li>Worked across the full development lifecycle, from requirement gathering to production release.</li>
+        <li>Planned and developed interfaces that simplified overall management and offered ease of use.</li>
+      </ul>
+      <p class="stack">Stack: <b>Core PHP</b>, Database: <b>PostgreSQL, MySQL</b>, Server: <b>in-house Linux LAMP</b></p>
+    </div>
+  </div>
+
+  <div class="role">
+    <div class="rail"><span class="ind">News &amp; Media</span><span class="ten">2 yrs 5 mos</span></div>
+    <div class="rbody">
+      <h3><a href="https://www.dainikbhaskargroup.com">Dainik Bhaskar</a> (Full-time) | PHP Developer</h3>
+      <div class="dates">Aug 2016 – Jan 2019</div>
+      <ul>
+        <li>Built in-house applications: E-paper API, News API, news management software, Survey and Lucky Draw tools, plus Google Sheets and Calendar API integrations.</li>
+        <li>Evaluated Google App Engine, AutoML, chatbots, Cloud Storage, load balancers and CI/CD to move in-house workloads to Google Cloud; deployed 5+ projects there.</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="role">
+    <div class="rail"><span class="ind">Gaming</span><span class="ten">10 mos</span></div>
+    <div class="rbody">
+      <h3><a href="https://in.linkedin.com/company/spielstudios">Spiel Studio</a> India Pvt. Ltd. (Full-time) | PHP Developer</h3>
+      <div class="dates">Aug 2015 – May 2016</div>
+      <ul>
+        <li>Built the E-Society management platform from the ground up.</li>
+        <li>Built APIs for Facebook games and mobile applications.</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="role">
+    <div class="rail"><span class="ind">Information Technology</span><span class="ten">1 yr 7 mos</span></div>
+    <div class="rbody">
+      <h3><a href="https://cyfuture.com">Cyfuture India Pvt. Ltd.</a> Jaipur (Full-time) | Management Associate</h3>
+      <div class="dates">Jan 2014 – Jul 2015</div>
+      <ul>
+        <li>Resolved product issues and presented the benefits of new technology to clients.</li>
+        <li>Gathered client requirements and worked with the product team to deliver them.</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="subhead">Part-time Roles</div>
+
+  <div class="role">
+    <div class="rail"><span class="ind">EdTech</span><span class="ten">3 yrs 3 mos</span></div>
+    <div class="rbody">
+      <h3><a href="https://eduprogress.co.in">Eduprogress Pvt. Ltd.</a> (Part-time) | Website Developer</h3>
+      <div class="dates">Sep 2018 – Dec 2021</div>
+      <ul>
+        <li>Converted design mockups into fully functional websites using HTML, JavaScript, AJAX and JSON.</li>
+        <li>Designed, implemented, and monitored web pages, plugins, and features to facilitate continuous improvements.</li>
+        <li>Worked closely with the marketing team as the web team's representative to establish project goals, timelines, and milestones.</li>
+        <li>Maintained website security through regular updates and patching to ensure its viability after launch.</li>
+        <li>Conducted Google-focused SEO and advertising campaigns in accordance with budgetary constraints.</li>
+      </ul>
+      <p class="stack">Stack: CodeIgniter 4, WordPress, MySQL, Linux shared hosting.</p>
+    </div>
+  </div>
+
+  <div class="role">
+    <div class="rail"><span class="ind">Education</span><span class="ten">2 yrs</span></div>
+    <div class="rbody">
+      <h3><a href="https://jguni.in">JG Group</a> of Colleges (Part-time) | Lead Website Developer</h3>
+      <div class="dates">Aug 2016 – Jul 2018</div>
+      <ul>
+        <li>Designed and built websites for JG Colleges and the proposed JG University, set up its initial IT infrastructure, and implemented Google Workspace for Education with a results-publishing tool for eight colleges.</li>
+      </ul>
+    </div>
+  </div>
+
+  <!-- Education -->
+  <section class="sec" style="border-top:1px solid var(--rule)">
+    <div class="label">Education</div>
+    <div class="edu">
+      <div>
+        <h3>Master of Computer Applications</h3>
+        <p>2012 – 2015<br>Rajasthan Technical University, Kota<br><a href="https://www.compucom.com">Compucom Institute of Information &amp; Technology, Jaipur</a></p>
+      </div>
+      <div>
+        <h3>Bachelor of Computer Applications</h3>
+        <p>2009 – 2012<br>University of Rajasthan<br>Compucom Institute of Information &amp; Technology, Jaipur</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Personal -->
+  <section class="sec personal">
+    <div class="label">Languages</div>
+    <div>
+      <p>Hindi, English, Gujarati (spoken)</p>
+    </div>
+  </section>
+  <div class="end"></div>
+
+</div>
+</body>
+</html>
