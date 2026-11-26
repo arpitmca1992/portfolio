@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Arpit Pathak, Engineering Manager</title>
-<meta name="description" content="Arpit Pathak, Engineering Manager leading agentic AI, DevOps and delivery teams. 12+ years across IT services, education, government, media and gaming.">
+<meta name="description" content="Arpit Pathak, Engineering Manager focused on agentic AI, cloud and DevOps. 12+ years across IT services, education, government, media and gaming.">
 <meta property="og:title" content="Arpit Pathak, Engineering Manager (Agentic AI)">
 <meta property="og:description" content="Engineering leader focused on agentic AI, cloud and DevOps, with 12+ years across five industries.">
 <meta property="og:image" content="photo.jpg">
@@ -14,145 +14,158 @@
 <link href="https://fonts.googleapis.com/css2?family=Familjen+Grotesk:wght@500;600;700&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
 /*
-  VOICE: calm, precise, engineering-led; confident without hype.
-  IDEA: a clear capability stack up front, then evidence by role and industry.
-  PICTURE: layered capability stack in the hero, and a 2014–2026 career ribbon coloured by industry.
-  COLOUR & TYPE: white ground, ink, cobalt for flow, mint for "passed"; industry hues only in the ribbon. Familjen Grotesk + IBM Plex Sans.
-  LAYOUT: left-aligned text beside the live diagram; quiet sections; one interactive ribbon.
+  VOICE: calm, senior, factual. No slogans.
+  IDEA: a career built like a technology stack — each era is a layer, agentic AI on top.
+  PICTURE: hero "strata" — four bands from 2014 to now, deepening slate to bright cobalt.
+  COLOUR & TYPE: white paper, ink, slate-to-cobalt strata, mint only for "current". Familjen Grotesk display + IBM Plex Sans text.
+  LAYOUT: hero split; below, editorial rows — sticky section title left, content right.
 */
 :root{
-  --bg:#ffffff; --fog:#eef1f6; --ink:#16191d; --sub:#4b525c; --line:#d6dbe3;
-  --cobalt:#2747ff; --cobalt-soft:#e4e8ff; --mint:#1fa97a; --mint-soft:#dcf4ea;
-  --i-ai:#2747ff; --i-it:#7d92ff; --i-edu:#f08c2e; --i-gov:#1fa97a; --i-media:#e5484d; --i-game:#0e9fbf;
+  --bg:#ffffff; --paper:#f5f6f8; --ink:#141820; --sub:#4d5562; --line:#dde1e7;
+  --cobalt:#2b4cff; --mint:#16a37a;
+  --s1:#1f2a37; --s2:#2c4162; --s3:#33589c; --s4:#2b4cff;
+  --i-ai:#2b4cff; --i-it:#7d92ff; --i-edu:#ef8a2b; --i-gov:#16a37a; --i-media:#e24b4f; --i-game:#0e9fbf;
   --display:'Familjen Grotesk','Segoe UI',system-ui,sans-serif;
   --text:'IBM Plex Sans','Segoe UI',system-ui,sans-serif;
 }
 @media (prefers-color-scheme:dark){
-  :root{--bg:#0f1218;--fog:#171c25;--ink:#eef1f6;--sub:#a5adba;--line:#2a313d;--cobalt:#6f86ff;--cobalt-soft:#1b2247;--mint:#3fd39f;--mint-soft:#123327;--i-ai:#5f78ff;--i-it:#94a5ff}
+  :root{--bg:#0e1117;--paper:#161b24;--ink:#eef1f6;--sub:#a3acba;--line:#272e3a;--cobalt:#6a82ff;--s1:#1a2230;--s2:#22324d;--s3:#2b4a85;--s4:#4a66ff;--i-ai:#5f78ff;--i-it:#94a5ff;--mint:#3fd39f}
 }
 *{box-sizing:border-box;margin:0;padding:0;min-width:0}
-html{scroll-behavior:smooth;scroll-padding-top:72px}
+html{scroll-behavior:smooth;scroll-padding-top:76px}
 body{background:var(--bg);color:var(--ink);font:16px/1.6 var(--text);overflow-x:clip;-webkit-font-smoothing:antialiased}
 a{color:inherit}
 a:focus-visible,button:focus-visible{outline:2px solid var(--cobalt);outline-offset:3px;border-radius:4px}
-.wrap{max-width:1160px;margin:0 auto;padding:0 clamp(18px,4vw,40px)}
+.wrap{max-width:1180px;margin:0 auto;padding:0 clamp(18px,4vw,44px)}
 
-nav{position:sticky;top:0;z-index:5;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
-nav .wrap{display:flex;align-items:center;justify-content:space-between;height:60px;gap:16px}
-.mark{display:flex;align-items:center;gap:10px;font:700 18px var(--display);text-decoration:none}
-.mark img{width:30px;height:30px;border-radius:50%;object-fit:cover}
-.links{display:flex;gap:clamp(12px,2.4vw,28px);overflow-x:auto}
-.links a{text-decoration:none;color:var(--sub);font-size:15px;white-space:nowrap;padding:6px 0}
+/* nav */
+nav{position:sticky;top:0;z-index:5;background:color-mix(in srgb,var(--bg) 90%,transparent);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;align-items:center;justify-content:space-between;height:64px;gap:16px}
+.mark{display:flex;align-items:center;gap:10px;font:700 18px var(--display);text-decoration:none;white-space:nowrap}
+.mark img{width:32px;height:32px;border-radius:50%;object-fit:cover}
+.navr{display:flex;align-items:center;gap:clamp(14px,2.4vw,28px)}
+.links{display:flex;gap:clamp(12px,2.2vw,26px)}
+.links a{text-decoration:none;color:var(--sub);font-size:15px;white-space:nowrap}
 .links a:hover{color:var(--ink)}
 
-.hero{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);gap:clamp(24px,5vw,64px);align-items:center;padding:clamp(32px,6vw,72px) 0 clamp(32px,5vw,64px)}
-.id{display:flex;align-items:center;gap:clamp(16px,2.4vw,24px)}
-.id img{width:clamp(84px,10vw,116px);height:clamp(84px,10vw,116px);border-radius:28px;object-fit:cover;box-shadow:0 0 0 4px var(--bg),0 0 0 6px var(--cobalt);flex:none}
-h1{font:700 clamp(38px,5.8vw,64px)/1.02 var(--display);letter-spacing:-1.4px;text-wrap:balance}
-.role{font:600 clamp(17px,1.9vw,20px)/1.3 var(--display);color:var(--sub);margin-top:8px}
-.pitch{font-size:clamp(17px,1.6vw,19px);margin-top:24px;max-width:34em}
-.facts{display:flex;flex-wrap:wrap;gap:10px 28px;margin-top:24px;color:var(--sub);font-size:15px}
-.facts b{display:block;font:700 26px/1.1 var(--display);color:var(--ink)}
-.cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
-.btn{display:inline-flex;align-items:center;gap:8px;min-height:46px;padding:0 20px;border-radius:10px;font:600 16px var(--text);text-decoration:none;border:1.5px solid var(--ink);background:transparent;color:var(--ink);cursor:pointer}
-.btn.primary{background:var(--ink);color:var(--bg)}
+/* buttons */
+.btn{display:inline-flex;align-items:center;gap:8px;min-height:46px;padding:0 20px;border-radius:10px;font:600 15.5px var(--text);text-decoration:none;border:1.5px solid var(--ink);color:var(--ink);white-space:nowrap}
+.btn.solid{background:var(--ink);color:var(--bg)}
 .btn.blue{background:var(--cobalt);border-color:var(--cobalt);color:#fff}
-.btn svg{width:18px;height:18px}
+.btn.sm{min-height:38px;padding:0 14px;font-size:14px}
+.btn svg{width:17px;height:17px}
 
-.pipe{background:var(--fog);border-radius:22px;padding:18px 18px 10px}
-.pipe svg{width:100%;height:auto;display:block}
-.pipe figcaption{font-size:14px;color:var(--sub);padding:6px 6px 4px}
-.node rect{fill:var(--bg);stroke:var(--line);stroke-width:1.5}
-.node.router rect{stroke:var(--cobalt)}
-.node.gate rect{stroke:var(--mint);fill:var(--mint-soft)}
-.node text{fill:var(--ink);font:600 15px var(--display)}
-.node text.s{fill:var(--sub);font:400 12.5px var(--text)}
-.edge{fill:none;stroke:var(--line);stroke-width:2}
-.dot{fill:var(--cobalt)}
-.stack{background:var(--fog);border-radius:22px;padding:clamp(14px,2vw,20px)}
-.layer{background:var(--bg);border-radius:14px;padding:13px 16px;border-left:5px solid var(--c);margin-bottom:10px;animation:rise calc(.45s + var(--i)*.14s) cubic-bezier(.2,.7,.2,1)}
-.layer h4{font:700 17px/1.2 var(--display)}
-.layer p{font-size:14.5px;color:var(--sub);margin-top:3px}
-.stack figcaption{font-size:14px;color:var(--sub);padding:4px 4px 0}
-@keyframes rise{0%{opacity:0;transform:translateY(14px)}35%{opacity:0;transform:translateY(14px)}100%{opacity:1;transform:none}}
+/* hero */
+.hero{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(28px,5vw,72px);align-items:center;padding:clamp(36px,6vw,84px) 0 clamp(40px,6vw,80px)}
+.who{display:flex;align-items:center;gap:18px;margin-bottom:26px}
+.who img{width:76px;height:76px;border-radius:50%;object-fit:cover}
+.who p{font-size:15px;color:var(--sub);line-height:1.4}
+.who b{display:block;font:600 16px var(--display);color:var(--ink)}
+h1{font:700 clamp(38px,4.8vw,58px)/1.04 var(--display);letter-spacing:-1.4px;text-wrap:balance}
+.pitch{font-size:clamp(17px,1.5vw,19px);color:var(--sub);margin-top:22px;max-width:32em}
+.cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:30px}
 
-section.block{padding:clamp(40px,6vw,80px) 0;border-top:1px solid var(--line)}
-h2{font:700 clamp(28px,3.4vw,40px)/1.08 var(--display);letter-spacing:-.6px;max-width:20em;text-wrap:balance}
-.lede{color:var(--sub);margin-top:10px;max-width:42em;font-size:17px}
+/* strata */
+.strata{position:relative}
+.strata ol{list-style:none;display:flex;flex-direction:column;gap:6px}
+.layer{display:grid;grid-template-columns:96px minmax(0,1fr);gap:16px;align-items:center;color:#fff;border-radius:16px;padding:16px 20px;min-height:calc(var(--y)*22px + 54px);animation:settle calc(.5s + var(--n)*.12s) cubic-bezier(.2,.75,.2,1)}
+.layer:nth-child(1){background:var(--s4);border-radius:22px 22px 16px 16px}
+.layer:nth-child(2){background:var(--s3)}
+.layer:nth-child(3){background:var(--s2)}
+.layer:nth-child(4){background:var(--s1);border-radius:16px 16px 22px 22px}
+.layer time{font:700 15px/1.2 var(--display);opacity:.85}
+.layer h3{font:700 clamp(17px,1.7vw,20px)/1.2 var(--display)}
+.layer p{font-size:14px;opacity:.82;margin-top:3px}
+.layer .now{display:inline-flex;align-items:center;gap:6px;font:600 12.5px var(--text);margin-left:10px;vertical-align:2px;opacity:.95}
+.layer .now::before{content:"";width:8px;height:8px;border-radius:50%;background:#5ef0bd}
+.strata figcaption{font-size:14px;color:var(--sub);margin-top:12px}
+@keyframes settle{0%{transform:translateY(-14px)}100%{transform:none}}
 
-.pillars{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(20px,3vw,40px);margin-top:36px}
-.pillar h3{font:700 21px/1.2 var(--display);padding-top:14px;border-top:3px solid var(--ink)}
-.pillar:nth-child(1) h3{border-color:var(--cobalt)}
-.pillar:nth-child(3) h3{border-color:var(--mint)}
-.pillar p{color:var(--sub);margin-top:8px}
-.pillar ul{list-style:none;margin-top:10px}
-.pillar li{padding:7px 0;border-bottom:1px solid var(--line);font-size:15px}
+/* editorial rows */
+.row{display:grid;grid-template-columns:240px minmax(0,1fr);gap:clamp(20px,4vw,56px);padding:clamp(44px,6vw,80px) 0;border-top:1px solid var(--line)}
+.row>header{position:sticky;top:96px;align-self:start}
+h2{font:700 clamp(26px,2.6vw,34px)/1.1 var(--display);letter-spacing:-.5px}
+.row>header p{color:var(--sub);font-size:15px;margin-top:10px}
 
-.ribbon{margin-top:34px;background:var(--fog);border-radius:22px;padding:clamp(16px,2.4vw,26px)}
-.row{display:grid;grid-template-columns:86px minmax(0,1fr);align-items:center;gap:12px;margin-bottom:10px}
-.row>span{font:600 14px var(--display);color:var(--sub)}
-.track{position:relative;height:54px;background:var(--bg);border-radius:12px}
-.seg{position:absolute;top:5px;bottom:5px;border:0;border-radius:9px;color:#fff;font:600 13px/1.15 var(--display);text-align:left;padding:0 9px;overflow:hidden;white-space:nowrap;text-overflow:ellipsis;cursor:pointer;opacity:.88;transition:opacity .15s,box-shadow .15s}
+/* focus */
+.focus{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(20px,3vw,36px)}
+.focus h3{font:700 19px/1.25 var(--display)}
+.focus p{color:var(--sub);margin-top:6px;font-size:15.5px}
+.focus ul{list-style:none;margin-top:12px;border-top:1px solid var(--line)}
+.focus li{padding:8px 0;border-bottom:1px solid var(--line);font-size:15px}
+
+/* work */
+.work{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 clamp(24px,4vw,48px)}
+.work article{padding:20px 0;border-bottom:1px solid var(--line)}
+.work article:nth-child(-n+2){border-top:1px solid var(--line)}
+.work h3{font:700 18.5px/1.25 var(--display)}
+.work .where{font-size:14px;color:var(--sub);margin:3px 0 8px}
+.work p{font-size:15.5px}
+
+/* career ribbon */
+.ribbon{background:var(--paper);border-radius:20px;padding:clamp(16px,2.4vw,24px)}
+.lane{display:grid;grid-template-columns:78px minmax(0,1fr);align-items:center;gap:12px;margin-bottom:10px}
+.lane>span{font:600 14px var(--display);color:var(--sub)}
+.track{position:relative;height:52px;background:var(--bg);border-radius:12px}
+.seg{position:absolute;top:5px;bottom:5px;border:0;border-radius:9px;color:#fff;font:600 13px/1.15 var(--display);text-align:left;padding:0 9px;overflow:hidden;white-space:nowrap;text-overflow:ellipsis;cursor:pointer;opacity:.85;transition:opacity .15s,box-shadow .15s}
 .seg:hover{opacity:1}
 .seg[aria-pressed=true]{opacity:1;box-shadow:0 0 0 3px var(--bg),0 0 0 5px var(--ink);z-index:2}
-.axis{position:relative;height:22px;margin-left:98px}
+.axis{position:relative;height:22px;margin-left:90px}
 .axis span{position:absolute;transform:translateX(-50%);font-size:12.5px;color:var(--sub)}
-.legend{display:flex;flex-wrap:wrap;gap:8px 18px;margin-top:14px;font-size:14px;color:var(--sub)}
-.legend i{display:inline-block;width:12px;height:12px;border-radius:4px;margin-right:7px;vertical-align:-1px}
-
-.detail{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.3fr);gap:clamp(18px,3vw,40px);margin-top:22px;padding:clamp(18px,2.6vw,28px);border:1.5px solid var(--line);border-radius:18px}
+.legend{display:flex;flex-wrap:wrap;gap:6px 18px;margin-top:12px;font-size:14px;color:var(--sub)}
+.legend i{display:inline-block;width:11px;height:11px;border-radius:3px;margin-right:7px;vertical-align:-1px}
+.detail{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.25fr);gap:clamp(18px,3vw,36px);margin-top:20px;padding:clamp(18px,2.6vw,26px);border:1.5px solid var(--line);border-radius:18px}
 .detail .ind{display:inline-flex;align-items:center;gap:8px;font-size:14px;color:var(--sub)}
 .detail .ind i{width:10px;height:10px;border-radius:3px}
-.detail h3{font:700 clamp(21px,2.3vw,26px)/1.15 var(--display);margin-top:8px}
+.detail h3{font:700 clamp(20px,2.1vw,24px)/1.2 var(--display);margin-top:8px}
 .detail .when{color:var(--sub);margin-top:4px}
+.detail .tech{font-size:14.5px;color:var(--sub);margin-top:14px}
+.detail .tech b{color:var(--ink);font-weight:600}
 .detail ul{padding-left:18px}
-.detail li{margin-bottom:5px}
-.chips{display:flex;flex-wrap:wrap;gap:7px;margin-top:14px}
-.chip{font-size:13.5px;padding:3px 10px;border-radius:999px;background:var(--cobalt-soft);color:var(--ink)}
-
-.inds{display:grid;gap:12px;margin-top:20px;max-width:760px}
-.ibar{display:grid;grid-template-columns:200px minmax(0,1fr) 92px;gap:14px;align-items:center}
-.ibar b{font:600 15.5px var(--display)}
-.ibar .bar{height:14px;border-radius:7px;background:var(--fog);overflow:hidden}
-.ibar .bar i{display:block;height:100%;border-radius:7px}
+.detail li{margin-bottom:6px}
+.inds{display:grid;gap:12px;margin-top:34px}
+.inds h3{font:700 18px var(--display);margin-bottom:4px}
+.ibar{display:grid;grid-template-columns:190px minmax(0,1fr) 92px;gap:14px;align-items:center}
+.ibar b{font:600 15px var(--display)}
+.ibar .bar{height:12px;border-radius:6px;background:var(--paper);overflow:hidden}
+.ibar .bar i{display:block;height:100%;border-radius:6px}
 .ibar span{font-size:14px;color:var(--sub);text-align:right;white-space:nowrap}
-.note{font-size:14px;color:var(--sub);margin-top:12px}
-.h3x{font:700 21px var(--display);margin-top:44px}
+.note{font-size:14px;color:var(--sub)}
 
-.case{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.4fr);gap:clamp(20px,4vw,56px);margin-top:40px;padding:clamp(22px,3vw,36px);background:var(--cobalt-soft);border-radius:22px}
-.case h3{font:700 clamp(22px,2.4vw,28px)/1.15 var(--display)}
-.case .tag{font-size:14px;color:var(--sub);margin-top:6px}
-.case dl{display:grid;gap:14px}
-.case dt{font-weight:600}
-.case dd{color:var(--sub)}
-.more{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(22px,3vw,40px) clamp(18px,3vw,36px);margin-top:32px}
-.more article{padding-top:14px;border-top:1px solid var(--line)}
-.more h3{font:700 19px/1.25 var(--display)}
-.more .where{font-size:14px;color:var(--sub);margin:4px 0 8px}
-.more p{font-size:15.5px}
+/* toolkit */
+.kit{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 clamp(24px,4vw,48px)}
+.kit div{padding:16px 0;border-bottom:1px solid var(--line)}
+.kit div:nth-child(-n+2){border-top:1px solid var(--line)}
+.kit h3{font:700 16px var(--display);margin-bottom:4px}
+.kit p{font-size:15px;color:var(--sub)}
+.kit p b{color:var(--ink);font-weight:600}
 
-.kit{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:4px clamp(24px,4vw,56px);margin-top:30px}
-.kit>div{padding:16px 0;border-bottom:1px solid var(--line)}
-.kit h3{font:700 16.5px var(--display)}
-.kit .chips{margin-top:9px}
-.kit .chip{background:var(--fog)}
-.kit .chip.k{background:var(--cobalt-soft);font-weight:600}
+/* contact */
+.contact{background:var(--s1);color:#fff;border-radius:24px;padding:clamp(28px,4vw,52px);display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:clamp(24px,4vw,56px);margin:clamp(44px,6vw,80px) 0 0}
+.contact h2{color:#fff}
+.contact .lead{opacity:.8;margin-top:10px}
+.contact .mail{display:inline-block;font:700 clamp(21px,2.8vw,34px)/1.2 var(--display);margin-top:22px;text-decoration:none;border-bottom:3px solid #6f88ff;word-break:break-all}
+.contact .cta .btn{border-color:#fff;color:#fff}
+.contact .cta .btn.blue{border-color:var(--cobalt)}
+.contact ul{list-style:none;align-self:end}
+.contact li{display:flex;justify-content:space-between;gap:16px;padding:11px 0;border-bottom:1px solid rgba(255,255,255,.16);font-size:15px}
+.contact li span{opacity:.75;text-align:right}
+footer{padding:26px 0 40px;color:var(--sub);font-size:14px}
 
-.contact{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:32px;align-items:end}
-.contact .big{font:700 clamp(22px,3.2vw,38px)/1.15 var(--display);text-decoration:none;border-bottom:3px solid var(--cobalt);word-break:break-word}
-.contact ul{list-style:none}
-.contact li{padding:10px 0;border-bottom:1px solid var(--line);display:flex;justify-content:space-between;gap:16px}
-.contact li span{color:var(--sub);text-align:right}
-footer{padding:28px 0 40px;color:var(--sub);font-size:14px}
-
-@media (prefers-reduced-motion:reduce){.dot{display:none}.layer{animation:none}.seg{transition:none}html{scroll-behavior:auto}}
-@media (max-width:900px){
-  .hero,.case,.detail,.contact{grid-template-columns:1fr}
-  .pillars,.more,.kit{grid-template-columns:1fr}
+@media (prefers-reduced-motion:reduce){.layer{animation:none}.seg{transition:none}html{scroll-behavior:auto}}
+@media (max-width:960px){
+  .hero{grid-template-columns:1fr}
+  .row{grid-template-columns:1fr}
+  .row>header{position:static}
+  .focus,.detail,.contact{grid-template-columns:1fr}
 }
-@media (max-width:600px){
-  .links a.hide-sm{display:none}
-  .row{grid-template-columns:1fr;gap:4px}
+@media (max-width:680px){
+  .links{display:none}
+  .work,.kit{grid-template-columns:1fr}
+  .work article:nth-child(2),.kit div:nth-child(2){border-top:0}
+  .layer{grid-template-columns:1fr;gap:4px}
+  .layer .now{display:flex;margin:4px 0 0}
+  .lane{grid-template-columns:1fr;gap:4px}
   .axis{margin-left:0}
   .seg{font-size:11px;padding:0 5px}
   .ibar{grid-template-columns:1fr 80px}
@@ -165,12 +178,16 @@ footer{padding:28px 0 40px;color:var(--sub);font-size:14px}
 <nav>
   <div class="wrap">
     <a class="mark" href="#top"><img src="photo.jpg" alt="">Arpit Pathak</a>
-    <div class="links">
-      <a href="#work">Work</a>
-      <a href="#career">Career</a>
-      <a href="#toolkit" class="hide-sm">Toolkit</a>
-      <a href="resume/">Resume</a>
-      <a href="#contact" class="hide-sm">Contact</a>
+    <div class="navr">
+      <div class="links">
+        <a href="#focus">Focus</a>
+        <a href="#work">Work</a>
+        <a href="#career">Career</a>
+        <a href="#toolkit">Toolkit</a>
+        <a href="#contact">Contact</a>
+      </div>
+      <a class="btn blue sm" href="resume/Arpit_Pathak_Resume.pdf" download="Arpit_Pathak_Resume.pdf">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v11M7 10l5 5 5-5M5 20h14"/></svg>Resume</a>
     </div>
   </div>
 </nav>
@@ -179,63 +196,55 @@ footer{padding:28px 0 40px;color:var(--sub);font-size:14px}
 
   <header class="hero">
     <div>
-      <div class="id">
+      <div class="who">
         <img src="photo.jpg" alt="Arpit Pathak">
-        <div>
-          <h1>Arpit Pathak</h1>
-          <p class="role">Engineering Manager, Agentic AI &amp; Platform Engineering</p>
-        </div>
+        <p><b>Arpit Pathak</b>Engineering Manager at Kadel Labs<br>Udaipur, India</p>
       </div>
-      <p class="pitch">Engineering leader with 12+ years across software development, cloud infrastructure and DevOps, now focused on bringing agentic AI into production with the guardrails, observability and security practices it needs.</p>
-      <div class="facts">
-        <div><b>12+</b>years in software</div>
-        <div><b>5</b>industries</div>
-        <div><b>3</b>clouds: AWS, Azure, GCP</div>
-      </div>
+      <h1>Engineering leader for agentic AI, cloud and DevOps</h1>
+      <p class="pitch">12+ years across software development, cloud infrastructure and delivery leadership in five industries. Today I focus on bringing agentic AI into production with the guardrails, observability and security practices it needs.</p>
       <div class="cta">
         <a class="btn blue" href="resume/Arpit_Pathak_Resume.pdf" download="Arpit_Pathak_Resume.pdf">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v11M7 10l5 5 5-5M5 20h14"/></svg>
-          Download resume</a>
-        <a class="btn primary" href="mailto:arpitmca1992v2@gmail.com">Email me</a>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v11M7 10l5 5 5-5M5 20h14"/></svg>Download resume</a>
+        <a class="btn solid" href="mailto:arpitmca1992v2@gmail.com">Email me</a>
         <a class="btn" href="https://www.linkedin.com/in/arpit-pathak-dev-ops/">LinkedIn</a>
       </div>
     </div>
 
-    <figure class="stack" aria-label="Capability overview">
-      <div class="layer" style="--i:0;--c:var(--cobalt)"><h4>Agentic AI</h4><p>AWS Strands, Amazon Bedrock, Google ADK, LangChain, LangGraph, MCP, guardrails</p></div>
-      <div class="layer" style="--i:1;--c:var(--i-it)"><h4>AI-assisted engineering</h4><p>Kiro, Claude Code, Cursor, Codex, Amazon Q, secure-coding standards</p></div>
-      <div class="layer" style="--i:2;--c:var(--i-game)"><h4>Cloud &amp; DevOps</h4><p>AWS, Azure, Google Cloud, Docker, Jenkins, CI/CD, logging and monitoring</p></div>
-      <div class="layer" style="--i:3;--c:var(--mint)"><h4>Security &amp; reliability</h4><p>SAST, VAPT, OWASP Top 10, SonarQube, Grafana, Prometheus</p></div>
-      <div class="layer" style="--i:4;--c:var(--i-edu)"><h4>Delivery leadership</h4><p>Agile/Scrum, estimation, release planning, hiring and mentoring</p></div>
-      <figcaption>Core areas of expertise</figcaption>
+    <figure class="strata" aria-label="Career built in layers, from 2014 to today">
+      <ol>
+        <li class="layer" style="--y:4;--n:3"><time>2023 – now</time><div><h3>Agentic AI, cloud and DevOps<span class="now">Current</span></h3><p>Kadel Labs: AWS Strands, Bedrock, LangGraph, MCP, CI/CD, observability</p></div></li>
+        <li class="layer" style="--y:4;--n:2"><time>2019 – 2023</time><div><h3>Secure enterprise systems</h3><p>IIM Ahmedabad, Gujarat High Court: Laravel, PostgreSQL, OWASP Top 10</p></div></li>
+        <li class="layer" style="--y:3.5;--n:1"><time>2015 – 2019</time><div><h3>PHP, APIs and Google Cloud</h3><p>Dainik Bhaskar, Spiel Studio: REST APIs, publishing tools, App Engine</p></div></li>
+        <li class="layer" style="--y:1.5;--n:0"><time>2014 – 2015</time><div><h3>Client and product work</h3><p>Cyfuture India: requirements and product support</p></div></li>
+      </ol>
+      <figcaption>Each layer built on the one below it.</figcaption>
     </figure>
   </header>
 
-  <section class="block" id="focus">
-    <h2>What I do at Kadel Labs</h2>
-    <p class="lede">Joined in February 2023 as Lead Developer and was promoted to Principal Engineer, then Engineering Manager.</p>
-    <div class="pillars">
-      <div class="pillar">
+  <section class="row" id="focus">
+    <header><h2>Focus at Kadel Labs</h2><p>Joined in February 2023 as Lead Developer; promoted to Principal Engineer, then Engineering Manager.</p></header>
+    <div class="focus">
+      <div>
         <h3>Agentic AI systems</h3>
         <p>Design and deliver agentic systems for production use.</p>
         <ul><li>AWS Strands, Bedrock, Google ADK, LangGraph</li><li>MCP tools, guardrails and reusable skills</li><li>AI-assisted delivery practices (AIDLC)</li></ul>
       </div>
-      <div class="pillar">
+      <div>
         <h3>Delivery leadership</h3>
-        <p>Lead cross-functional teams of developers, DevOps engineers and QA across concurrent client projects.</p>
+        <p>Lead cross-functional teams of developers, DevOps engineers and QA.</p>
         <ul><li>Delivery owner for 3+ large-scale projects</li><li>Estimation, sprints and release planning</li><li>Hiring, mentoring and performance reviews</li></ul>
       </div>
-      <div class="pillar">
+      <div>
         <h3>Security and reliability</h3>
-        <p>Define how code is reviewed, released and monitored in production.</p>
-        <ul><li>SAST, VAPT and OWASP Top 10 in the pipeline</li><li>CI/CD, Zabbix, Grafana, Prometheus</li><li>ISO and CMMI audit-ready processes</li></ul>
+        <p>Define how code is reviewed, released and monitored.</p>
+        <ul><li>SAST, VAPT and OWASP Top 10</li><li>CI/CD, logging and monitoring</li><li>ISO and CMMI audit-ready processes</li></ul>
       </div>
     </div>
   </section>
 
-  <section class="block" id="work">
-    <h2>Selected work</h2>
-        <div class="more">
+  <section class="row" id="work">
+    <header><h2>Selected work</h2></header>
+    <div class="work">
       <article><h3>AI-driven code review</h3><p class="where">Kadel Labs</p><p>Integrated automated code review into the delivery pipeline using n8n and Amazon Q for an enterprise client.</p></article>
       <article><h3>AI-assisted development standards</h3><p class="where">Kadel Labs</p><p>Defined how teams use AI coding agents (Kiro, Claude, Cursor, Codex, Antigravity), with secure-coding practices aligned to SAST and VAPT.</p></article>
       <article><h3>Agentic automation proofs of concept</h3><p class="where">Kadel Labs</p><p>Delivered POCs for agentic automation, OCR + LLM processing and n8n workflow automation, plus accelerators for chatbots and summarization.</p></article>
@@ -245,45 +254,39 @@ footer{padding:28px 0 40px;color:var(--sub);font-size:14px}
     </div>
   </section>
 
-  <section class="block" id="career">
-    <h2>12+ years across five industries</h2>
-    <p class="lede">Each bar is a role, colored by industry. Select a role to see responsibilities and technologies.</p>
-    <div class="ribbon">
-      <div class="row"><span>Full-time</span><div class="track" id="t-full"></div></div>
-      <div class="row"><span>Part-time</span><div class="track" id="t-part"></div></div>
-      <div class="axis" id="axis"></div>
-      <div class="legend" id="legend"></div>
+  <section class="row" id="career">
+    <header><h2>Career</h2><p>12+ years across five industries. Select a role to see responsibilities and technologies.</p></header>
+    <div>
+      <div class="ribbon">
+        <div class="lane"><span>Full-time</span><div class="track" id="t-full"></div></div>
+        <div class="lane"><span>Part-time</span><div class="track" id="t-part"></div></div>
+        <div class="axis" id="axis"></div>
+        <div class="legend" id="legend"></div>
+      </div>
+      <div class="detail" id="detail" aria-live="polite"></div>
+      <div class="inds"><h3>Time in each industry</h3><div id="inds" style="display:grid;gap:12px"></div><p class="note">Education includes part-time roles that ran alongside full-time work.</p></div>
     </div>
-    <div class="detail" id="detail" aria-live="polite"></div>
-
-    <h3 class="h3x">Time in each industry</h3>
-    <div class="inds" id="inds"></div>
-    <p class="note">Education includes part-time roles that ran alongside full-time work.</p>
   </section>
 
-  <section class="block" id="toolkit">
-    <h2>Toolkit</h2>
-    <p class="lede">Technologies and practices, grouped by area. Highlighted items are my current core stack.</p>
+  <section class="row" id="toolkit">
+    <header><h2>Toolkit</h2><p>Technologies and practices by area. Bold items are my current core stack.</p></header>
     <div class="kit" id="kit"></div>
   </section>
 
-  <section class="block" id="contact">
-    <div class="contact">
-      <div>
-        <h2>Open to engineering leadership and agentic AI roles</h2>
-        <p class="lede" style="margin-bottom:18px">Email is the fastest way to reach me.</p>
-        <a class="big" href="mailto:arpitmca1992v2@gmail.com">arpitmca1992v2@gmail.com</a>
-        <div class="cta"><a class="btn blue" href="resume/Arpit_Pathak_Resume.pdf" download="Arpit_Pathak_Resume.pdf"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v11M7 10l5 5 5-5M5 20h14"/></svg>Download resume</a></div>
-      </div>
-      <ul>
-        <li>LinkedIn <a href="https://www.linkedin.com/in/arpit-pathak-dev-ops/">arpit-pathak-dev-ops</a></li>
-        <li>GitHub <a href="https://github.com/arpitmca1992">arpitmca1992</a></li>
-        <li>Resume <a href="resume/">View online</a></li>
-        <li>Education <span>MCA, Rajasthan Technical University</span></li>
-        <li>Languages <span>Hindi, English, Gujarati</span></li>
-        <li>Based in <span>Udaipur, India</span></li>
-      </ul>
+  <section id="contact" class="contact">
+    <div>
+      <h2>Open to engineering leadership and agentic AI roles</h2>
+      <p class="lead">Email is the fastest way to reach me.</p>
+      <a class="mail" href="mailto:arpitmca1992v2@gmail.com">arpitmca1992v2@gmail.com</a>
+      <div class="cta"><a class="btn blue" href="resume/Arpit_Pathak_Resume.pdf" download="Arpit_Pathak_Resume.pdf"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v11M7 10l5 5 5-5M5 20h14"/></svg>Download resume</a><a class="btn" href="resume/">View resume online</a></div>
     </div>
+    <ul>
+      <li>LinkedIn <a href="https://www.linkedin.com/in/arpit-pathak-dev-ops/">arpit-pathak-dev-ops</a></li>
+      <li>GitHub <a href="https://github.com/arpitmca1992">arpitmca1992</a></li>
+      <li>Education <span>MCA, Rajasthan Technical University</span></li>
+      <li>Languages <span>Hindi, English, Gujarati</span></li>
+      <li>Location <span>Udaipur, India</span></li>
+    </ul>
   </section>
 </main>
 
@@ -367,7 +370,7 @@ function select(id){
       <span class="ind"><i style="background:${IND[r.ind].c}"></i>${esc(IND[r.ind].n)}, ${r.type==='full'?'full-time':'part-time'}</span>
       <h3>${esc(r.t)}, ${esc(r.co)}</h3>
       <p class="when">${fmt(r.s)} – ${r.now?'Present':fmt(r.e)} (${dur(months(r))})</p>
-      <div class="chips">${r.stack.map(s=>`<span class="chip">${esc(s)}</span>`).join('')}</div>
+      <p class="tech"><b>Technologies:</b> ${r.stack.map(esc).join(', ')}</p>
     </div>
     <ul>${r.pts.map(p=>`<li>${esc(p)}</li>`).join('')}</ul>`;
 }
@@ -378,7 +381,7 @@ function renderIndustries(){
   document.getElementById('inds').innerHTML=rows.map(([n,m,c])=>`<div class="ibar"><b>${esc(n)}</b><div class="bar"><i style="width:${m/max*100}%;background:${c}"></i></div><span>${dur(m)}</span></div>`).join('');
 }
 function renderKit(){
-  document.getElementById('kit').innerHTML=KIT.map(([h,items])=>`<div><h3>${esc(h)}</h3><div class="chips">${items.map(i=>{const k=i.endsWith('*');return `<span class="chip${k?' k':''}">${esc(k?i.slice(0,-1):i)}</span>`}).join('')}</div></div>`).join('');
+  document.getElementById('kit').innerHTML=KIT.map(([h,items])=>`<div><h3>${esc(h)}</h3><p>${items.map(i=>i.endsWith('*')?`<b>${esc(i.slice(0,-1))}</b>`:esc(i)).join(', ')}</p></div>`).join('');
 }
 renderRibbon(); select('kadel'); renderIndustries(); renderKit();
 }
