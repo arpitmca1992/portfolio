@@ -4,28 +4,31 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Arpit Pathak, Engineering Manager</title>
-<meta name="description" content="Arpit Pathak — Engineering Manager leading agentic AI, DevOps and delivery teams. 12+ years building secure, scalable platforms.">
-<meta property="og:title" content="Arpit Pathak — Engineering Manager, Agentic AI">
-<meta property="og:description" content="I lead teams that put agentic AI into production — securely, observably, on time.">
+<meta name="description" content="Arpit Pathak, Engineering Manager leading agentic AI, DevOps and delivery teams. 12+ years across IT services, education, government, media and gaming.">
+<meta property="og:title" content="Arpit Pathak, Engineering Manager (Agentic AI)">
+<meta property="og:description" content="I lead teams that put agentic AI into production, securely, observably and on time.">
+<meta property="og:image" content="photo.jpg">
+<link rel="icon" href="photo.jpg">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Familjen+Grotesk:wght@500;600;700&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
 /*
   VOICE: calm, precise, engineering-led; confident without hype.
-  IDEA: the page behaves like a system diagram — a real multi-agent pipeline runs in the hero.
-  PICTURE: animated 5-stage agent pipeline (router → parallel models → CI gate → decision).
-  COLOUR & TYPE: white ground, ink, cobalt for flow, mint for "passed the gate"; Familjen Grotesk + IBM Plex Sans.
-  LAYOUT: left-aligned text column beside the live diagram; quiet sections below, one timeline.
+  IDEA: the page behaves like a system diagram; a real multi-agent pipeline runs in the hero.
+  PICTURE: animated pipeline in the hero, and a 2014–2026 career ribbon coloured by industry.
+  COLOUR & TYPE: white ground, ink, cobalt for flow, mint for "passed"; industry hues only in the ribbon. Familjen Grotesk + IBM Plex Sans.
+  LAYOUT: left-aligned text beside the live diagram; quiet sections; one interactive ribbon.
 */
 :root{
   --bg:#ffffff; --fog:#eef1f6; --ink:#16191d; --sub:#4b525c; --line:#d6dbe3;
   --cobalt:#2747ff; --cobalt-soft:#e4e8ff; --mint:#1fa97a; --mint-soft:#dcf4ea;
+  --i-ai:#2747ff; --i-it:#7d92ff; --i-edu:#f08c2e; --i-gov:#1fa97a; --i-media:#e5484d; --i-game:#0e9fbf;
   --display:'Familjen Grotesk','Segoe UI',system-ui,sans-serif;
   --text:'IBM Plex Sans','Segoe UI',system-ui,sans-serif;
 }
 @media (prefers-color-scheme:dark){
-  :root{--bg:#0f1218;--fog:#171c25;--ink:#eef1f6;--sub:#a5adba;--line:#2a313d;--cobalt:#6f86ff;--cobalt-soft:#1d2550;--mint:#3fd39f;--mint-soft:#123327}
+  :root{--bg:#0f1218;--fog:#171c25;--ink:#eef1f6;--sub:#a5adba;--line:#2a313d;--cobalt:#6f86ff;--cobalt-soft:#1b2247;--mint:#3fd39f;--mint-soft:#123327;--i-ai:#5f78ff;--i-it:#94a5ff}
 }
 *{box-sizing:border-box;margin:0;padding:0;min-width:0}
 html{scroll-behavior:smooth;scroll-padding-top:72px}
@@ -34,28 +37,29 @@ a{color:inherit}
 a:focus-visible,button:focus-visible{outline:2px solid var(--cobalt);outline-offset:3px;border-radius:4px}
 .wrap{max-width:1160px;margin:0 auto;padding:0 clamp(18px,4vw,40px)}
 
-/* nav */
 nav{position:sticky;top:0;z-index:5;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
 nav .wrap{display:flex;align-items:center;justify-content:space-between;height:60px;gap:16px}
-.mark{font:700 18px var(--display);text-decoration:none;letter-spacing:-.2px}
+.mark{display:flex;align-items:center;gap:10px;font:700 18px var(--display);text-decoration:none}
+.mark img{width:30px;height:30px;border-radius:50%;object-fit:cover}
 .links{display:flex;gap:clamp(12px,2.4vw,28px);overflow-x:auto}
 .links a{text-decoration:none;color:var(--sub);font-size:15px;white-space:nowrap;padding:6px 0}
 .links a:hover{color:var(--ink)}
 
-/* hero */
-.hero{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);gap:clamp(24px,5vw,64px);align-items:center;padding:clamp(36px,6vw,80px) 0 clamp(32px,5vw,64px)}
-h1{font:700 clamp(40px,6.2vw,68px)/1.02 var(--display);letter-spacing:-1.5px;text-wrap:balance}
-.role{font:600 clamp(18px,2vw,21px)/1.3 var(--display);color:var(--sub);margin-top:14px}
-.pitch{font-size:clamp(17px,1.6vw,19px);margin-top:22px;max-width:34em;color:var(--ink)}
-.facts{display:flex;flex-wrap:wrap;gap:10px 28px;margin-top:26px;color:var(--sub);font-size:15px}
+.hero{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);gap:clamp(24px,5vw,64px);align-items:center;padding:clamp(32px,6vw,72px) 0 clamp(32px,5vw,64px)}
+.id{display:flex;align-items:center;gap:clamp(16px,2.4vw,24px)}
+.id img{width:clamp(84px,10vw,116px);height:clamp(84px,10vw,116px);border-radius:28px;object-fit:cover;box-shadow:0 0 0 4px var(--bg),0 0 0 6px var(--cobalt);flex:none}
+h1{font:700 clamp(38px,5.8vw,64px)/1.02 var(--display);letter-spacing:-1.4px;text-wrap:balance}
+.role{font:600 clamp(17px,1.9vw,20px)/1.3 var(--display);color:var(--sub);margin-top:8px}
+.pitch{font-size:clamp(17px,1.6vw,19px);margin-top:24px;max-width:34em}
+.facts{display:flex;flex-wrap:wrap;gap:10px 28px;margin-top:24px;color:var(--sub);font-size:15px}
 .facts b{display:block;font:700 26px/1.1 var(--display);color:var(--ink)}
-.cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:30px}
-.btn{display:inline-flex;align-items:center;min-height:46px;padding:0 20px;border-radius:10px;font:600 16px var(--text);text-decoration:none;border:1.5px solid var(--ink)}
+.cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
+.btn{display:inline-flex;align-items:center;gap:8px;min-height:46px;padding:0 20px;border-radius:10px;font:600 16px var(--text);text-decoration:none;border:1.5px solid var(--ink);background:transparent;color:var(--ink);cursor:pointer}
 .btn.primary{background:var(--ink);color:var(--bg)}
-.btn:hover{transform:translateY(-1px)}
+.btn.blue{background:var(--cobalt);border-color:var(--cobalt);color:#fff}
+.btn svg{width:18px;height:18px}
 
-/* pipeline */
-.pipe{position:relative;background:var(--fog);border-radius:22px;padding:18px 18px 10px}
+.pipe{background:var(--fog);border-radius:22px;padding:18px 18px 10px}
 .pipe svg{width:100%;height:auto;display:block}
 .pipe figcaption{font-size:14px;color:var(--sub);padding:6px 6px 4px}
 .node rect{fill:var(--bg);stroke:var(--line);stroke-width:1.5}
@@ -65,13 +69,10 @@ h1{font:700 clamp(40px,6.2vw,68px)/1.02 var(--display);letter-spacing:-1.5px;tex
 .node text.s{fill:var(--sub);font:400 12.5px var(--text)}
 .edge{fill:none;stroke:var(--line);stroke-width:2}
 .dot{fill:var(--cobalt)}
-.dot.ok{fill:var(--mint)}
-@media (prefers-reduced-motion:reduce){.dot{display:none}.btn:hover{transform:none}html{scroll-behavior:auto}}
 
-/* sections */
 section.block{padding:clamp(40px,6vw,80px) 0;border-top:1px solid var(--line)}
 h2{font:700 clamp(28px,3.4vw,40px)/1.08 var(--display);letter-spacing:-.6px;max-width:20em;text-wrap:balance}
-.lede{color:var(--sub);margin-top:10px;max-width:40em;font-size:17px}
+.lede{color:var(--sub);margin-top:10px;max-width:42em;font-size:17px}
 
 .pillars{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(20px,3vw,40px);margin-top:36px}
 .pillar h3{font:700 21px/1.2 var(--display);padding-top:14px;border-top:3px solid var(--ink)}
@@ -81,7 +82,37 @@ h2{font:700 clamp(28px,3.4vw,40px)/1.08 var(--display);letter-spacing:-.6px;max-
 .pillar ul{list-style:none;margin-top:10px}
 .pillar li{padding:7px 0;border-bottom:1px solid var(--line);font-size:15px}
 
-/* work */
+.ribbon{margin-top:34px;background:var(--fog);border-radius:22px;padding:clamp(16px,2.4vw,26px)}
+.row{display:grid;grid-template-columns:86px minmax(0,1fr);align-items:center;gap:12px;margin-bottom:10px}
+.row>span{font:600 14px var(--display);color:var(--sub)}
+.track{position:relative;height:54px;background:var(--bg);border-radius:12px}
+.seg{position:absolute;top:5px;bottom:5px;border:0;border-radius:9px;color:#fff;font:600 13px/1.15 var(--display);text-align:left;padding:0 9px;overflow:hidden;white-space:nowrap;text-overflow:ellipsis;cursor:pointer;opacity:.88;transition:opacity .15s,box-shadow .15s}
+.seg:hover{opacity:1}
+.seg[aria-pressed=true]{opacity:1;box-shadow:0 0 0 3px var(--bg),0 0 0 5px var(--ink);z-index:2}
+.axis{position:relative;height:22px;margin-left:98px}
+.axis span{position:absolute;transform:translateX(-50%);font-size:12.5px;color:var(--sub)}
+.legend{display:flex;flex-wrap:wrap;gap:8px 18px;margin-top:14px;font-size:14px;color:var(--sub)}
+.legend i{display:inline-block;width:12px;height:12px;border-radius:4px;margin-right:7px;vertical-align:-1px}
+
+.detail{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.3fr);gap:clamp(18px,3vw,40px);margin-top:22px;padding:clamp(18px,2.6vw,28px);border:1.5px solid var(--line);border-radius:18px}
+.detail .ind{display:inline-flex;align-items:center;gap:8px;font-size:14px;color:var(--sub)}
+.detail .ind i{width:10px;height:10px;border-radius:3px}
+.detail h3{font:700 clamp(21px,2.3vw,26px)/1.15 var(--display);margin-top:8px}
+.detail .when{color:var(--sub);margin-top:4px}
+.detail ul{padding-left:18px}
+.detail li{margin-bottom:5px}
+.chips{display:flex;flex-wrap:wrap;gap:7px;margin-top:14px}
+.chip{font-size:13.5px;padding:3px 10px;border-radius:999px;background:var(--cobalt-soft);color:var(--ink)}
+
+.inds{display:grid;gap:12px;margin-top:20px;max-width:760px}
+.ibar{display:grid;grid-template-columns:200px minmax(0,1fr) 92px;gap:14px;align-items:center}
+.ibar b{font:600 15.5px var(--display)}
+.ibar .bar{height:14px;border-radius:7px;background:var(--fog);overflow:hidden}
+.ibar .bar i{display:block;height:100%;border-radius:7px}
+.ibar span{font-size:14px;color:var(--sub);text-align:right;white-space:nowrap}
+.note{font-size:14px;color:var(--sub);margin-top:12px}
+.h3x{font:700 21px var(--display);margin-top:44px}
+
 .case{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.4fr);gap:clamp(20px,4vw,56px);margin-top:40px;padding:clamp(22px,3vw,36px);background:var(--cobalt-soft);border-radius:22px}
 .case h3{font:700 clamp(22px,2.4vw,28px)/1.15 var(--display)}
 .case .tag{font-size:14px;color:var(--sub);margin-top:6px}
@@ -89,49 +120,36 @@ h2{font:700 clamp(28px,3.4vw,40px)/1.08 var(--display);letter-spacing:-.6px;max-
 .case dt{font-weight:600}
 .case dd{color:var(--sub)}
 .more{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(18px,3vw,36px);margin-top:36px}
-.more article h3{font:700 19px/1.25 var(--display)}
-.more article .where{font-size:14px;color:var(--sub);margin:4px 0 8px}
-.more article p{font-size:15.5px}
+.more h3{font:700 19px/1.25 var(--display)}
+.more .where{font-size:14px;color:var(--sub);margin:4px 0 8px}
+.more p{font-size:15.5px}
 
-/* timeline */
-.tl{list-style:none;margin-top:36px;position:relative}
-.tl::before{content:"";position:absolute;left:118px;top:6px;bottom:6px;width:2px;background:var(--line)}
-.tl li{display:grid;grid-template-columns:100px minmax(0,1fr);gap:38px;padding:12px 0;position:relative}
-.tl li::before{content:"";position:absolute;left:112px;top:19px;width:14px;height:14px;border-radius:50%;background:var(--bg);border:2px solid var(--sub)}
-.tl li.now::before{border-color:var(--cobalt);background:var(--cobalt)}
-.tl time{font:600 15px var(--display);color:var(--sub);text-align:right;padding-top:1px;white-space:nowrap}
-.tl h3{font:700 18px/1.3 var(--display)}
-.tl p{color:var(--sub);font-size:15px}
-.tl .pt{color:var(--sub);font-weight:500;font-size:14px}
-
-/* toolkit */
 .kit{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:4px clamp(24px,4vw,56px);margin-top:30px}
-.kit div{display:grid;grid-template-columns:170px minmax(0,1fr);gap:16px;padding:14px 0;border-bottom:1px solid var(--line)}
-.kit b{font:600 15.5px var(--display)}
-.kit span{color:var(--sub);font-size:15px}
+.kit>div{padding:16px 0;border-bottom:1px solid var(--line)}
+.kit h3{font:700 16.5px var(--display)}
+.kit .chips{margin-top:9px}
+.kit .chip{background:var(--fog)}
+.kit .chip.k{background:var(--cobalt-soft);font-weight:600}
 
-/* contact */
 .contact{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:32px;align-items:end}
-.contact .big{font:700 clamp(24px,3.4vw,40px)/1.15 var(--display);text-decoration:none;border-bottom:3px solid var(--cobalt);word-break:break-word}
+.contact .big{font:700 clamp(22px,3.2vw,38px)/1.15 var(--display);text-decoration:none;border-bottom:3px solid var(--cobalt);word-break:break-word}
 .contact ul{list-style:none}
 .contact li{padding:10px 0;border-bottom:1px solid var(--line);display:flex;justify-content:space-between;gap:16px}
-.contact li span{color:var(--sub)}
+.contact li span{color:var(--sub);text-align:right}
 footer{padding:28px 0 40px;color:var(--sub);font-size:14px}
 
+@media (prefers-reduced-motion:reduce){.dot{display:none}.seg{transition:none}html{scroll-behavior:auto}}
 @media (max-width:900px){
-  .hero{grid-template-columns:1fr}
-  .pillars,.more{grid-template-columns:1fr}
-  .case{grid-template-columns:1fr}
-  .kit{grid-template-columns:1fr}
-  .contact{grid-template-columns:1fr}
+  .hero,.case,.detail,.contact{grid-template-columns:1fr}
+  .pillars,.more,.kit{grid-template-columns:1fr}
 }
 @media (max-width:600px){
   .links a.hide-sm{display:none}
-  .tl::before{left:7px}
-  .tl li{grid-template-columns:1fr;gap:2px;padding-left:30px}
-  .tl li::before{left:1px}
-  .tl time{text-align:left}
-  .kit div{grid-template-columns:1fr;gap:2px}
+  .row{grid-template-columns:1fr;gap:4px}
+  .axis{margin-left:0}
+  .seg{font-size:11px;padding:0 5px}
+  .ibar{grid-template-columns:1fr 80px}
+  .ibar .bar{grid-column:1/-1;order:3}
 }
 </style>
 </head>
@@ -139,13 +157,13 @@ footer{padding:28px 0 40px;color:var(--sub);font-size:14px}
 
 <nav>
   <div class="wrap">
-    <a class="mark" href="#top">Arpit Pathak</a>
+    <a class="mark" href="#top"><img src="photo.jpg" alt="">Arpit Pathak</a>
     <div class="links">
       <a href="#work">Work</a>
-      <a href="#career" class="hide-sm">Career</a>
+      <a href="#career">Career</a>
       <a href="#toolkit" class="hide-sm">Toolkit</a>
       <a href="resume/">Resume</a>
-      <a href="#contact">Contact</a>
+      <a href="#contact" class="hide-sm">Contact</a>
     </div>
   </div>
 </nav>
@@ -154,17 +172,25 @@ footer{padding:28px 0 40px;color:var(--sub);font-size:14px}
 
   <header class="hero">
     <div>
-      <h1>Arpit Pathak</h1>
-      <p class="role">Engineering Manager, Agentic AI &amp; Platform Engineering</p>
+      <div class="id">
+        <img src="photo.jpg" alt="Arpit Pathak">
+        <div>
+          <h1>Arpit Pathak</h1>
+          <p class="role">Engineering Manager, Agentic AI &amp; Platform Engineering</p>
+        </div>
+      </div>
       <p class="pitch">I lead teams that put agentic AI into production, with the routing, guardrails, observability and security reviews that make it safe to ship. Twelve years ago I was writing PHP; today I run an 8-person agentic AI team and a 16-person delivery org at Kadel Labs.</p>
       <div class="facts">
         <div><b>12+</b>years building software</div>
-        <div><b>8</b>engineers on my AI team</div>
+        <div><b>5</b>industries</div>
+        <div><b>8</b>on my AI team</div>
         <div><b>16</b>in my delivery org</div>
       </div>
       <div class="cta">
+        <a class="btn blue" href="resume/Arpit_Pathak_Resume.pdf" download="Arpit_Pathak_Resume.pdf">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v11M7 10l5 5 5-5M5 20h14"/></svg>
+          Download resume</a>
         <a class="btn primary" href="mailto:arpitmca1992@gmail.com">Email me</a>
-        <a class="btn" href="resume/">View resume</a>
         <a class="btn" href="https://www.linkedin.com/in/arpit-pathak-dev-ops/">LinkedIn</a>
       </div>
     </div>
@@ -172,22 +198,18 @@ footer{padding:28px 0 40px;color:var(--sub);font-size:14px}
     <figure class="pipe" aria-label="Diagram of a five-stage multi-agent review pipeline">
       <svg viewBox="0 0 400 520" role="img">
         <title>Documents enter, a model router splits work between Claude Opus for high-stakes decisions and Amazon Nova Pro for volume checks, both pass a CI quality gate, and a reviewed decision comes out.</title>
-        <!-- edges -->
         <path class="edge" d="M200 66 V112"/>
         <path class="edge" d="M200 168 C200 200 100 196 100 232"/>
         <path class="edge" d="M200 168 C200 200 300 196 300 232"/>
         <path class="edge" d="M100 296 C100 330 200 324 200 356"/>
         <path class="edge" d="M300 296 C300 330 200 324 200 356"/>
         <path class="edge" d="M200 412 V454"/>
-        <!-- motion paths (invisible) -->
         <path id="pa" d="M200 40 V140 C200 200 100 196 100 264 C100 330 200 324 200 384 V486" fill="none"/>
         <path id="pb" d="M200 40 V140 C200 200 300 196 300 264 C300 330 200 324 200 384 V486" fill="none"/>
-        <!-- moving work items -->
         <circle class="dot" r="6"><animateMotion dur="5s" repeatCount="indefinite" begin="0s"><mpath href="#pa"/></animateMotion></circle>
         <circle class="dot" r="6"><animateMotion dur="5s" repeatCount="indefinite" begin="-1.25s"><mpath href="#pb"/></animateMotion></circle>
         <circle class="dot" r="6"><animateMotion dur="5s" repeatCount="indefinite" begin="-2.5s"><mpath href="#pb"/></animateMotion></circle>
         <circle class="dot" r="6"><animateMotion dur="5s" repeatCount="indefinite" begin="-3.75s"><mpath href="#pa"/></animateMotion></circle>
-        <!-- nodes -->
         <g class="node"><rect x="110" y="14" width="180" height="52" rx="12"/><text x="200" y="38" text-anchor="middle">Documents in</text><text class="s" x="200" y="56" text-anchor="middle">files and a checklist</text></g>
         <g class="node router"><rect x="110" y="112" width="180" height="56" rx="12"/><text x="200" y="137" text-anchor="middle">Model router</text><text class="s" x="200" y="156" text-anchor="middle">picks a model per check</text></g>
         <g class="node"><rect x="20" y="232" width="160" height="64" rx="12"/><text x="100" y="259" text-anchor="middle">Claude Opus</text><text class="s" x="100" y="279" text-anchor="middle">high-stakes calls</text></g>
@@ -205,30 +227,18 @@ footer{padding:28px 0 40px;color:var(--sub);font-size:14px}
     <div class="pillars">
       <div class="pillar">
         <h3>Build agentic systems</h3>
-        <p>I lead an 8-member team designing agents that do real work in regulated domains.</p>
-        <ul>
-          <li>AWS Strands, Bedrock, Google ADK, LangGraph</li>
-          <li>MCP tools, guardrails and reusable skills</li>
-          <li>AI-assisted delivery practices (AIDLC)</li>
-        </ul>
+        <p>I lead an 8-member team designing agents that do real work in production.</p>
+        <ul><li>AWS Strands, Bedrock, Google ADK, LangGraph</li><li>MCP tools, guardrails and reusable skills</li><li>AI-assisted delivery practices (AIDLC)</li></ul>
       </div>
       <div class="pillar">
         <h3>Lead delivery</h3>
         <p>I run a 16-member org of developers, DevOps and QA across concurrent client projects.</p>
-        <ul>
-          <li>Owner for 3+ large-scale projects</li>
-          <li>Estimation, sprints and release planning</li>
-          <li>Hiring, mentoring and performance reviews</li>
-        </ul>
+        <ul><li>Owner for 3+ large-scale projects</li><li>Estimation, sprints and release planning</li><li>Hiring, mentoring and performance reviews</li></ul>
       </div>
       <div class="pillar">
         <h3>Keep it secure and running</h3>
-        <p>I set the engineering bar for how code is reviewed, shipped and watched in production.</p>
-        <ul>
-          <li>SAST, VAPT and OWASP Top 10 in the pipeline</li>
-          <li>CI/CD, Zabbix, Grafana, Prometheus</li>
-          <li>ISO and CMMI audit-ready processes</li>
-        </ul>
+        <p>I set the bar for how code is reviewed, shipped and watched in production.</p>
+        <ul><li>SAST, VAPT and OWASP Top 10 in the pipeline</li><li>CI/CD, Zabbix, Grafana, Prometheus</li><li>ISO and CMMI audit-ready processes</li></ul>
       </div>
     </div>
   </section>
@@ -236,63 +246,41 @@ footer{padding:28px 0 40px;color:var(--sub);font-size:14px}
   <section class="block" id="work">
     <h2>Selected work</h2>
     <p class="lede">From multi-agent pipelines to systems a whole campus relied on during COVID-19.</p>
-
     <div class="case">
-      <div>
-        <h3>Multi-agent document-review pipeline</h3>
-        <p class="tag">Kadel Labs</p>
-      </div>
+      <div><h3>Multi-agent document-review pipeline</h3><p class="tag">Kadel Labs</p></div>
       <dl>
         <div><dt>Problem</dt><dd>Document reviews run against a long checklist that must be checked accurately, and some checks carry far more risk than others.</dd></div>
         <div><dt>What I designed</dt><dd>A 5-stage pipeline with a model router: Claude Opus takes the high-stakes decisions, Amazon Nova Pro handles volume checks, and stages run in parallel with asyncio.</dd></div>
         <div><dt>How it stays trustworthy</dt><dd>Idempotent stages, end-to-end observability and a CI quality gate that every change must pass.</dd></div>
       </dl>
     </div>
-
     <div class="more">
-      <article>
-        <h3>AWS Intel to Graviton migration</h3>
-        <p class="where">Kadel Labs</p>
-        <p>Moved workloads to ARM-based Graviton instances, improving performance and cutting infrastructure cost, with monitoring rebuilt on Zabbix, Grafana and Prometheus.</p>
-      </article>
-      <article>
-        <h3>Campus vaccination portal</h3>
-        <p class="where">IIM Ahmedabad</p>
-        <p>Led the full build of the portal used to register, track and report vaccinations during COVID-19, alongside an LMS and admissions systems.</p>
-      </article>
-      <article>
-        <h3>Court case management system</h3>
-        <p class="where">Gujarat High Court, with NIC</p>
-        <p>Built case filing, billing, payments, drafting and scheduling, developed to OWASP Top 10 security practices.</p>
-      </article>
+      <article><h3>AWS Intel to Graviton migration</h3><p class="where">Kadel Labs</p><p>Moved workloads to ARM-based Graviton instances, improving performance and cutting infrastructure cost, with monitoring rebuilt on Zabbix, Grafana and Prometheus.</p></article>
+      <article><h3>Campus vaccination portal</h3><p class="where">IIM Ahmedabad</p><p>Led the full build of the portal used to register, track and report vaccinations during COVID-19, alongside an LMS and admissions systems.</p></article>
+      <article><h3>Court case management system</h3><p class="where">Gujarat High Court, with NIC</p><p>Built case filing, billing, payments, drafting and scheduling, developed to OWASP Top 10 security practices.</p></article>
     </div>
   </section>
 
   <section class="block" id="career">
-    <h2>Twelve years, from PHP to agents</h2>
-    <ol class="tl" reversed>
-      <li class="now"><time>2023 – now</time><div><h3>Engineering Manager, Kadel Labs</h3><p>Lead Developer → Principal Engineer → Engineering Manager. Agentic AI, DevOps and delivery leadership. Employee of the Month (2×), Employee of the Year.</p></div></li>
-      <li><time>2020 – 2023</time><div><h3>Software Engineer, IIM Ahmedabad</h3><p>Enterprise apps for admissions, finance, HR and academics; legacy migration to Laravel.</p></div></li>
-      <li><time>2019 – 2020</time><div><h3>Software Engineer, Gujarat High Court</h3><p>Court case management system under NIC supervision.</p></div></li>
-      <li><time>2016 – 2019</time><div><h3>PHP Developer, Dainik Bhaskar</h3><p>Publishing APIs and tools; moved in-house workloads to Google Cloud.</p></div></li>
-      <li><time>2015 – 2016</time><div><h3>PHP Developer, Spiel Studio</h3><p>Community management platform and APIs for Facebook games.</p></div></li>
-      <li><time>2014 – 2015</time><div><h3>Management Associate, Cyfuture India</h3><p>Client requirements and product support.</p></div></li>
-    </ol>
-    <p class="lede"><span class="pt">Alongside:</span> part-time web development for Eduprogress (2018 – 2021) and JG Group of Colleges (2016 – 2018). MCA, Rajasthan Technical University (2015).</p>
+    <h2>Twelve years across five industries</h2>
+    <p class="lede">Each bar is a role, placed on the calendar and coloured by industry. Select one to see what I built there and the stack I used.</p>
+    <div class="ribbon">
+      <div class="row"><span>Full-time</span><div class="track" id="t-full"></div></div>
+      <div class="row"><span>Part-time</span><div class="track" id="t-part"></div></div>
+      <div class="axis" id="axis"></div>
+      <div class="legend" id="legend"></div>
+    </div>
+    <div class="detail" id="detail" aria-live="polite"></div>
+
+    <h3 class="h3x">Time in each industry</h3>
+    <div class="inds" id="inds"></div>
+    <p class="note">Education includes part-time roles that ran alongside full-time work.</p>
   </section>
 
   <section class="block" id="toolkit">
     <h2>Toolkit</h2>
-    <div class="kit">
-      <div><b>Agentic AI</b><span>AWS Strands, Google ADK, LangChain, LangGraph, Bedrock (Claude, Nova), MCP, guardrails, model routing, n8n</span></div>
-      <div><b>AI coding agents</b><span>Kiro, Claude Code, Cursor, Codex, Antigravity, Amazon Q</span></div>
-      <div><b>Languages</b><span>Python, PHP, JavaScript, TypeScript, Node.js, SQL</span></div>
-      <div><b>Frameworks</b><span>Laravel, Django, Flask, CodeIgniter, React, Vue.js</span></div>
-      <div><b>Cloud</b><span>AWS (EC2, ECS, Lambda, Graviton), Azure, Google Cloud, Cloudflare</span></div>
-      <div><b>DevOps &amp; security</b><span>Jenkins, Docker, Git, SonarQube, SAST, VAPT, Grafana, Prometheus</span></div>
-      <div><b>Data</b><span>MySQL, PostgreSQL, MongoDB, Redis</span></div>
-      <div><b>Ways of working</b><span>Agile/Scrum, ISO and CMMI documentation, architecture specs</span></div>
-    </div>
+    <p class="lede">Everything on my resume, grouped the way I use it. Highlighted items are what I work with most today.</p>
+    <div class="kit" id="kit"></div>
   </section>
 
   <section class="block" id="contact">
@@ -301,11 +289,14 @@ footer{padding:28px 0 40px;color:var(--sub);font-size:14px}
         <h2>Hiring for agentic AI or engineering leadership?</h2>
         <p class="lede" style="margin-bottom:18px">Email is the fastest way to reach me.</p>
         <a class="big" href="mailto:arpitmca1992@gmail.com">arpitmca1992@gmail.com</a>
+        <div class="cta"><a class="btn blue" href="resume/Arpit_Pathak_Resume.pdf" download="Arpit_Pathak_Resume.pdf"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v11M7 10l5 5 5-5M5 20h14"/></svg>Download resume</a></div>
       </div>
       <ul>
         <li>LinkedIn <a href="https://www.linkedin.com/in/arpit-pathak-dev-ops/">arpit-pathak-dev-ops</a></li>
         <li>GitHub <a href="https://github.com/arpitmca1992">arpitmca1992</a></li>
-        <li>Resume <a href="resume/">View or print</a></li>
+        <li>Resume <a href="resume/">View online</a></li>
+        <li>Education <span>MCA, Rajasthan Technical University</span></li>
+        <li>Languages <span>Hindi, English, Gujarati</span></li>
         <li>Based in <span>Udaipur, India</span></li>
       </ul>
     </div>
@@ -313,5 +304,98 @@ footer{padding:28px 0 40px;color:var(--sub);font-size:14px}
 </main>
 
 <footer class="wrap">© 2026 Arpit Pathak</footer>
+
+<script>
+{
+const IND={
+  ai:{n:'IT services & agentic AI',c:'var(--i-ai)'},
+  it:{n:'IT & cloud services',c:'var(--i-it)'},
+  edu:{n:'Education',c:'var(--i-edu)'},
+  gov:{n:'Government & legal',c:'var(--i-gov)'},
+  media:{n:'News & media',c:'var(--i-media)'},
+  game:{n:'Gaming',c:'var(--i-game)'}
+};
+const ROLES=[
+  {id:'kadel',co:'Kadel Labs',short:'Kadel Labs',t:'Engineering Manager',ind:'ai',type:'full',s:[2023,2],e:[2026,11],now:true,
+   pts:['Lead Developer to Principal Engineer to Engineering Manager','Lead an 8-member agentic AI team and a 16-member delivery org (12 developers and DevOps engineers, plus QA)','Architected a 5-stage multi-agent document-review pipeline with model routing, asyncio parallelism, idempotent stages and a CI quality gate','Led the AWS Intel to Graviton migration and rebuilt monitoring on Zabbix, Grafana and Prometheus','Defined AI-assisted development practices aligned to SAST and VAPT; ISO and CMMI audit-ready processes','Employee of the Month (2×) and Employee of the Year'],
+   stack:['AWS Strands','Amazon Bedrock','Claude Opus','Nova Pro','Google ADK','LangChain','LangGraph','MCP','Guardrails','n8n','OCR + LLM','Amazon Q','Kiro','Cursor','Codex','AWS Graviton','CI/CD','SonarQube','Zabbix','Grafana','Prometheus','Bitrix24 CRM']},
+  {id:'iim',co:'IIM Ahmedabad',short:'IIM Ahmedabad',t:'Software Engineer',ind:'edu',type:'full',s:[2020,11],e:[2023,2],
+   pts:['Built enterprise applications for administration, admissions, finance, HR, faculty services and IT operations','Led end-to-end development of a campus-wide vaccination management portal during COVID-19','Built an online learning management system and applications for executive, doctoral and diploma programs','Migrated legacy systems to secure, scalable Laravel architectures'],
+   stack:['Laravel','CodeIgniter 4','PHP','MySQL','PostgreSQL','LAMP','AWS EC2','Git']},
+  {id:'ghc',co:'Gujarat High Court',short:'Gujarat HC',t:'Software Engineer',ind:'gov',type:'full',s:[2019,2],e:[2020,11],
+   pts:['Built a court case management system under NIC supervision: filing, billing, payments, drafting, proceedings and scheduling','Developed to OWASP Top 10 security practices; reusable code for distributed cloud environments','Modernized legacy codebases and worked from requirements to production release'],
+   stack:['Core PHP','PostgreSQL','MySQL','Linux LAMP','OWASP Top 10']},
+  {id:'db',co:'Dainik Bhaskar',short:'Dainik Bhaskar',t:'PHP Developer',ind:'media',type:'full',s:[2016,8],e:[2019,1],
+   pts:['Built in-house REST APIs and content management tools for digital publishing','Integrated Google Sheets and Calendar APIs','Evaluated App Engine, AutoML, Cloud Storage, load balancers and CI/CD; deployed 5+ projects on Google Cloud'],
+   stack:['PHP','REST APIs','Google Cloud','App Engine','AutoML','Cloud Storage','Load balancing','CI/CD','Google APIs']},
+  {id:'spiel',co:'Spiel Studio India',short:'Spiel',t:'PHP Developer',ind:'game',type:'full',s:[2015,8],e:[2016,5],
+   pts:['Built a residential community management platform from the ground up','Built APIs for Facebook games and mobile applications'],
+   stack:['PHP','REST APIs','Facebook APIs','MySQL']},
+  {id:'cyf',co:'Cyfuture India',short:'Cyfuture',t:'Management Associate',ind:'it',type:'full',s:[2014,1],e:[2015,7],
+   pts:['Resolved product issues and presented the benefits of new technology to clients','Gathered client requirements and worked with the product team to deliver them'],
+   stack:['Client requirements','Product support']},
+  {id:'edu',co:'Eduprogress',short:'Eduprogress',t:'Website Developer',ind:'edu',type:'part',s:[2018,9],e:[2021,12],
+   pts:['Converted design mockups into working websites','Built and monitored pages, plugins and features; kept sites patched and secure','Ran Google SEO and advertising campaigns within budget'],
+   stack:['HTML','JavaScript','AJAX','JSON','CodeIgniter 4','WordPress','MySQL','SEO']},
+  {id:'jg',co:'JG Group of Colleges',short:'JG Group',t:'Lead Website Developer',ind:'edu',type:'part',s:[2016,8],e:[2018,7],
+   pts:['Built websites for the colleges and the proposed university, and set up its initial IT infrastructure','Implemented Google Workspace for Education and a results-publishing tool for eight colleges'],
+   stack:['Web development','Google Workspace','IT infrastructure']}
+];
+const KIT=[
+  ['Agentic AI & LLM',['AWS Strands*','Google ADK*','LangChain*','LangGraph*','Amazon Bedrock*','Claude*','Nova*','OpenAI API','MCP servers & tools*','Skills design*','Guardrails*','Model routing*','Multi-stage agent pipelines*','OCR + LLM','n8n','PyTorch']],
+  ['AI coding agents',['Kiro*','Claude Code*','Cursor*','Codex*','Antigravity*','Amazon Q','Emergent','Windsurf','Replit']],
+  ['Languages & backend',['Python*','Flask','Django','Node.js','PHP*','Laravel*','CodeIgniter','JavaScript','TypeScript','Java','C','SQL','Shell scripting']],
+  ['Frontend',['HTML5','CSS3','React','Vue.js','Angular','Bootstrap','Material-UI','jQuery','AJAX','Cordova','WordPress']],
+  ['Cloud & infrastructure',['AWS*','EC2','ECS','Lambda','Cognito','SES','CloudWatch','Graviton*','Azure','Google Cloud','App Engine','Compute Engine','AutoML','Cloudflare','LAMP','Auto-scaling','Cost optimization']],
+  ['DevOps, security & observability',['Git','GitHub','Bitbucket','Azure Repos','Azure DevOps','Jenkins*','Docker*','CI/CD*','SAST*','VAPT*','OWASP Top 10*','SonarQube','Zabbix','Grafana*','Prometheus*','Release automation']],
+  ['Databases',['MySQL*','PostgreSQL*','MongoDB','Redis','BigData','Database architecture','Query optimization','Data modeling']],
+  ['Platforms & tools',['Bitrix24 CRM','Custom CRM','Chatbots','Google APIs','Google Analytics','SEO','Composer','NPM','Webpack','Babel','Visual Studio']],
+  ['Documentation & governance',['Architecture diagrams','System specifications','Technical memos','ISO audits','CMMI audits','SOPs','Release notes','Markdown docs']],
+  ['Delivery & management',['Agile/Scrum*','Requirements analysis','Effort estimation*','Sprint planning*','Delivery management*','Hiring & mentoring*','Testing practices','Branching & release strategy']]
+];
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const M=(y,m)=>y*12+(m-1);
+const START=M(2014,1), END=M(2026,12), SPAN=END-START;
+const months=r=>M(...r.e)-M(...r.s)+1;
+const dur=n=>{const y=Math.floor(n/12),m=n%12;return [y?y+(y>1?' yrs':' yr'):'',m?m+' mos':''].filter(Boolean).join(' ')};
+const MON=['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'];
+const fmt=a=>MON[a[1]-1]+' '+a[0];
+
+function renderRibbon(){
+  for(const type of ['full','part']){
+    document.getElementById('t-'+type).innerHTML=ROLES.filter(r=>r.type===type).map(r=>{
+      const l=(M(...r.s)-START)/SPAN*100, w=months(r)/SPAN*100;
+      return `<button class="seg" data-id="${r.id}" aria-pressed="false" style="left:${l}%;width:calc(${w}% - 3px);background:${IND[r.ind].c}" aria-label="${esc(r.t+' at '+r.co+', '+fmt(r.s)+' to '+(r.now?'present':fmt(r.e)))}">${w>7?esc(r.short):''}</button>`;
+    }).join('');
+  }
+  document.getElementById('axis').innerHTML=[2014,2016,2018,2020,2022,2024,2026].map(y=>`<span style="left:${(M(y,1)-START)/SPAN*100}%">${y}</span>`).join('');
+  const used=[...new Set(ROLES.map(r=>r.ind))];
+  document.getElementById('legend').innerHTML=used.map(k=>`<span><i style="background:${IND[k].c}"></i>${esc(IND[k].n)}</span>`).join('');
+  document.querySelectorAll('.seg').forEach(b=>b.addEventListener('click',()=>select(b.dataset.id)));
+}
+function select(id){
+  const r=ROLES.find(x=>x.id===id); if(!r) return;
+  document.querySelectorAll('.seg').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.id===id)));
+  document.getElementById('detail').innerHTML=`
+    <div>
+      <span class="ind"><i style="background:${IND[r.ind].c}"></i>${esc(IND[r.ind].n)}, ${r.type==='full'?'full-time':'part-time'}</span>
+      <h3>${esc(r.t)}, ${esc(r.co)}</h3>
+      <p class="when">${fmt(r.s)} – ${r.now?'Present':fmt(r.e)} (${dur(months(r))})</p>
+      <div class="chips">${r.stack.map(s=>`<span class="chip">${esc(s)}</span>`).join('')}</div>
+    </div>
+    <ul>${r.pts.map(p=>`<li>${esc(p)}</li>`).join('')}</ul>`;
+}
+function renderIndustries(){
+  const tot={};ROLES.forEach(r=>{tot[r.ind]=(tot[r.ind]||0)+months(r)});
+  const rows=[['IT services & agentic AI',(tot.ai||0)+(tot.it||0),'var(--i-ai)'],['Education',tot.edu,'var(--i-edu)'],['News & media',tot.media,'var(--i-media)'],['Government & legal',tot.gov,'var(--i-gov)'],['Gaming',tot.game,'var(--i-game)']];
+  const max=Math.max(...rows.map(x=>x[1]));
+  document.getElementById('inds').innerHTML=rows.map(([n,m,c])=>`<div class="ibar"><b>${esc(n)}</b><div class="bar"><i style="width:${m/max*100}%;background:${c}"></i></div><span>${dur(m)}</span></div>`).join('');
+}
+function renderKit(){
+  document.getElementById('kit').innerHTML=KIT.map(([h,items])=>`<div><h3>${esc(h)}</h3><div class="chips">${items.map(i=>{const k=i.endsWith('*');return `<span class="chip${k?' k':''}">${esc(k?i.slice(0,-1):i)}</span>`}).join('')}</div></div>`).join('');
+}
+renderRibbon(); select('kadel'); renderIndustries(); renderKit();
+}
+</script>
 </body>
 </html>
