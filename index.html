@@ -4,9 +4,9 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Arpit Pathak, Engineering Manager</title>
-<meta name="description" content="Arpit Pathak, Engineering Manager focused on agentic AI, cloud and DevOps. 12+ years across IT services, education, government, media and gaming.">
+<meta name="description" content="Arpit Pathak, Engineering Manager focused on agentic AI, cloud and DevOps. Project experience across AI platforms, legal-tech, education systems, media APIs and more.">
 <meta property="og:title" content="Arpit Pathak, Engineering Manager (Agentic AI)">
-<meta property="og:description" content="Engineering leader focused on agentic AI, cloud and DevOps, with 12+ years across five industries.">
+<meta property="og:description" content="Engineering leader for agentic AI, cloud and DevOps—with project domains from intelligent automation to campus systems and delivery governance.">
 <meta property="og:image" content="photo.jpg">
 <link rel="icon" href="photo.jpg">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -94,13 +94,13 @@ h2{font:700 clamp(26px,2.6vw,34px)/1.1 var(--display);letter-spacing:-.5px}
 .focus ul{list-style:none;margin-top:12px;border-top:1px solid var(--line)}
 .focus li{padding:8px 0;border-bottom:1px solid var(--line);font-size:15px}
 
-/* work */
-.work{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 clamp(24px,4vw,48px)}
-.work article{padding:20px 0;border-bottom:1px solid var(--line)}
-.work article:nth-child(-n+2){border-top:1px solid var(--line)}
-.work h3{font:700 18.5px/1.25 var(--display)}
-.work .where{font-size:14px;color:var(--sub);margin:3px 0 8px}
-.work p{font-size:15.5px}
+/* projects */
+.projects{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 clamp(24px,4vw,48px)}
+.projects article{padding:20px 0;border-bottom:1px solid var(--line)}
+.projects article:nth-child(-n+2){border-top:1px solid var(--line)}
+.projects h3{font:700 18.5px/1.25 var(--display)}
+.projects .scope{font-size:14px;color:var(--cobalt);margin:4px 0 8px;font-weight:500}
+.projects p{font-size:15.5px;color:var(--sub)}
 
 /* career ribbon */
 .ribbon{background:var(--paper);border-radius:20px;padding:clamp(16px,2.4vw,24px)}
@@ -161,8 +161,8 @@ footer{padding:26px 0 40px;color:var(--sub);font-size:14px}
 }
 @media (max-width:680px){
   .links{display:none}
-  .work,.kit{grid-template-columns:1fr}
-  .work article:nth-child(2),.kit div:nth-child(2){border-top:0}
+  .projects,.kit{grid-template-columns:1fr}
+  .projects article:nth-child(2),.kit div:nth-child(2){border-top:0}
   .layer{grid-template-columns:1fr;gap:4px}
   .layer .now{display:flex;margin:4px 0 0}
   .lane{grid-template-columns:1fr;gap:4px}
@@ -181,7 +181,7 @@ footer{padding:26px 0 40px;color:var(--sub);font-size:14px}
     <div class="navr">
       <div class="links">
         <a href="#focus">Focus</a>
-        <a href="#work">Work</a>
+        <a href="#projects">Projects</a>
         <a href="#career">Career</a>
         <a href="#toolkit">Toolkit</a>
         <a href="#contact">Contact</a>
@@ -214,7 +214,7 @@ footer{padding:26px 0 40px;color:var(--sub);font-size:14px}
       <ol>
         <li class="layer" style="--y:4;--n:3"><time>2023 – now</time><div><h3>Agentic AI, cloud and DevOps<span class="now">Current</span></h3><p>Kadel Labs: AWS Strands, Bedrock, LangGraph, MCP, CI/CD, monitoring</p></div></li>
         <li class="layer" style="--y:4;--n:2"><time>2019 – 2023</time><div><h3>Secure enterprise systems</h3><p>IIM Ahmedabad, Gujarat High Court: Laravel, PostgreSQL, OWASP Top 10</p></div></li>
-        <li class="layer" style="--y:3.5;--n:1"><time>2015 – 2019</time><div><h3>PHP, APIs and Google Cloud</h3><p>Dainik Bhaskar, Spiel Studio: REST APIs, publishing tools, App Engine</p></div></li>
+        <li class="layer" style="--y:3.5;--n:1"><time>2015 – 2019</time><div><h3>PHP, APIs and Google Cloud</h3><p>Dainik Bhaskar: REST APIs, publishing tools, App Engine</p></div></li>
         <li class="layer" style="--y:1.5;--n:0"><time>2014 – 2015</time><div><h3>Client and product work</h3><p>Cyfuture India: requirements and product support</p></div></li>
       </ol>
       <figcaption>Each layer built on the one below it.</figcaption>
@@ -242,15 +242,62 @@ footer{padding:26px 0 40px;color:var(--sub);font-size:14px}
     </div>
   </section>
 
-  <section class="row" id="work">
-    <header><h2>Selected work</h2></header>
-    <div class="work">
-      <article><h3>AI-driven code review</h3><p class="where">Kadel Labs</p><p>Integrated automated code review into the delivery pipeline using n8n and Amazon Q for an enterprise client.</p></article>
-      <article><h3>AI-assisted development standards</h3><p class="where">Kadel Labs</p><p>Defined how teams use AI coding agents (Kiro, Claude, Cursor, Codex, Antigravity), with secure-coding practices aligned to SAST and VAPT.</p></article>
-      <article><h3>Agentic automation proofs of concept</h3><p class="where">Kadel Labs</p><p>Delivered POCs for agentic automation, OCR + LLM processing and n8n workflow automation, plus accelerators for chatbots and summarization.</p></article>
-      <article><h3>AWS Intel to Graviton migration</h3><p class="where">Kadel Labs</p><p>Moved workloads to ARM-based Graviton instances, improving performance and reducing infrastructure cost, with monitoring on Zabbix, Grafana and Prometheus.</p></article>
-      <article><h3>Campus vaccination portal</h3><p class="where">IIM Ahmedabad</p><p>Led the full build of the portal used to register, track and report vaccinations during COVID-19, alongside an LMS and admissions systems.</p></article>
-      <article><h3>Court case management system</h3><p class="where">Gujarat High Court, with NIC</p><p>Built modules for case filing, billing, payments, drafting and scheduling, following OWASP Top 10 security practices.</p></article>
+  <section class="row" id="projects">
+    <header>
+      <h2>Project experience</h2>
+      <p>Delivery domains across client and internal work. Product and client names omitted.</p>
+    </header>
+    <div class="projects">
+      <article>
+        <h3>Agentic AI &amp; intelligent automation</h3>
+        <p class="scope">Architecture, PoCs, production guidance · AI platform</p>
+        <p>Multi-agent systems, MCP tool integrations, guardrails, OCR + LLM document pipelines, summarization accelerators, and workflow automation for internal and client processes.</p>
+      </article>
+      <article>
+        <h3>AI-assisted engineering &amp; code review</h3>
+        <p class="scope">Process design &amp; integration · Developer productivity</p>
+        <p>Pipeline-integrated AI code review, AIDLC standards, and secure AI-coding practices aligned to SAST and VAPT for enterprise delivery teams.</p>
+      </article>
+      <article>
+        <h3>CRM, chatbots &amp; workflow platforms</h3>
+        <p class="scope">Engineering leadership · Business systems</p>
+        <p>Enterprise CRM implementations, custom workflow automation, chatbot frameworks, and internal tools supporting sales, operations, and service teams.</p>
+      </article>
+      <article>
+        <h3>Legal-tech &amp; e-court case management</h3>
+        <p class="scope">Full-stack delivery · Government / legal</p>
+        <p>Secure case filing, billing, payments, drafting, proceedings, and scheduling modules for government legal workflows, built to OWASP Top 10 practices.</p>
+      </article>
+      <article>
+        <h3>Campus &amp; higher-education systems</h3>
+        <p class="scope">End-to-end build &amp; modernization · Education</p>
+        <p>Administration, admissions, finance, HR, faculty services, program lifecycle apps, vaccination registration and reporting, and online LMS for coursework and faculty interaction.</p>
+      </article>
+      <article>
+        <h3>Digital publishing &amp; content APIs</h3>
+        <p class="scope">API development · Media</p>
+        <p>In-house REST APIs and content tools for news publishing, surveys, and editorial workflows, plus spreadsheet/calendar integrations and multi-project cloud deployment.</p>
+      </article>
+      <article>
+        <h3>Cloud migration &amp; observability</h3>
+        <p class="scope">DevOps ownership · Infrastructure</p>
+        <p>Workload migration to ARM-based cloud instances for cost and performance gains; monitoring, alerting, and auto-scaling insight across the portfolio.</p>
+      </article>
+      <article>
+        <h3>EdTech sites &amp; institutional platforms</h3>
+        <p class="scope">Web lead · Education services</p>
+        <p>Marketing and college websites, results publishing for multiple campuses, education workspace setup, SEO and ads, and ongoing security patching.</p>
+      </article>
+      <article>
+        <h3>Community &amp; consumer APIs</h3>
+        <p class="scope">PHP development · Consumer / gaming</p>
+        <p>Residential community management platform built from scratch, plus APIs powering social and mobile game clients.</p>
+      </article>
+      <article>
+        <h3>Quality, compliance &amp; delivery governance</h3>
+        <p class="scope">Process ownership · Engineering management</p>
+        <p>ISO and CMMI audit-ready engineering processes, standardized reviews and releases, and documentation spanning specs, SOPs, and onboarding guides.</p>
+      </article>
     </div>
   </section>
 
@@ -315,9 +362,6 @@ const ROLES=[
   {id:'db',co:'Dainik Bhaskar',short:'Dainik Bhaskar',t:'PHP Developer',ind:'media',type:'full',s:[2016,8],e:[2019,2],
    pts:['Built in-house REST APIs and content management tools for digital publishing','Integrated Google Sheets and Calendar APIs','Evaluated App Engine, AutoML, Cloud Storage, load balancers and CI/CD; deployed 5+ projects on Google Cloud'],
    stack:['PHP','REST APIs','Google Cloud','App Engine','AutoML','Cloud Storage','Load balancing','CI/CD','Google APIs']},
-  {id:'spiel',co:'Spiel Studio India',short:'Spiel',t:'PHP Developer',ind:'game',type:'full',s:[2015,8],e:[2016,5],
-   pts:['Built a residential community management platform from the ground up','Built APIs for Facebook games and mobile applications'],
-   stack:['PHP','REST APIs','Facebook APIs','MySQL']},
   {id:'cyf',co:'Cyfuture India',short:'Cyfuture',t:'Management Associate',ind:'it',type:'full',s:[2014,1],e:[2015,7],
    pts:['Resolved product issues and presented the benefits of new technology to clients','Gathered client requirements and worked with the product team to deliver them'],
    stack:['Client requirements','Product support']},
@@ -376,7 +420,7 @@ function select(id){
 }
 function renderIndustries(){
   const tot={};ROLES.forEach(r=>{tot[r.ind]=(tot[r.ind]||0)+months(r)});
-  const rows=[['IT services & agentic AI',(tot.ai||0)+(tot.it||0),'var(--i-ai)'],['Education',tot.edu,'var(--i-edu)'],['News & media',tot.media,'var(--i-media)'],['Government & legal',tot.gov,'var(--i-gov)'],['Gaming',tot.game,'var(--i-game)']];
+  const rows=[['IT services & agentic AI',(tot.ai||0)+(tot.it||0),'var(--i-ai)'],['Education',tot.edu,'var(--i-edu)'],['News & media',tot.media,'var(--i-media)'],['Government & legal',tot.gov,'var(--i-gov)']].filter(([,m])=>m>0);
   const max=Math.max(...rows.map(x=>x[1]));
   document.getElementById('inds').innerHTML=rows.map(([n,m,c])=>`<div class="ibar"><b>${esc(n)}</b><div class="bar"><i style="width:${m/max*100}%;background:${c}"></i></div><span>${dur(m)}</span></div>`).join('');
 }
